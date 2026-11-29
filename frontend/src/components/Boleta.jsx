@@ -14,7 +14,7 @@ export default function Boleta({ venta, onClose }) {
         className="boleta-hoja w-full max-w-sm max-h-full overflow-y-auto rounded bg-white p-6 font-mono text-xs text-black"
       >
         <div className="text-center border-b border-dashed border-black pb-3">
-          <p className="text-base font-bold">Minimarket Primavera</p>
+          <img src="/logo.png" alt="Minimarket Primavera" className="mx-auto mb-2 w-40" />
           <p>Boleta {venta.codigo}</p>
           <p>{new Date(venta.fecha_hora).toLocaleString("es-PE")}</p>
           <p>Cajero: {venta.cajero}</p>

@@ -1,6 +1,5 @@
 import { useState } from "react";
 import Alert from "../components/Alert";
-import PrimaveraLogo from "../components/PrimaveraLogo";
 import Spinner from "../components/Spinner";
 import { api } from "../api/client";
 
@@ -32,10 +31,7 @@ export default function LoginPage({ onLoginSuccess, initialNotice }) {
       <div className="relative z-10 w-full max-w-sm mt-12">
         <div className="rounded-xl border border-light-outline-variant/80 bg-light-surface-container-lowest/95 p-7 shadow-xl backdrop-blur-sm">
           <div className="mb-6 text-center">
-            <PrimaveraLogo className="mx-auto mb-3 h-14 w-14 shadow-sm" />
-            <h1 className="font-headline text-2xl font-semibold text-light-on-surface">
-              Minimarket Primavera
-            </h1>
+            <img src="/logo.png" alt="Minimarket Primavera" className="mx-auto w-56 rounded-lg bg-white p-2" />
             <p className="mt-1 text-xs font-medium text-light-on-surface-variant">
               Gestor de Ventas · Caja en Soles (S/.)
             </p>

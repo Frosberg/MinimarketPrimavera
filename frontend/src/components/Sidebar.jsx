@@ -5,7 +5,6 @@ import {
   LogOut,
   ReceiptText,
 } from "lucide-react";
-import PrimaveraLogo from "./PrimaveraLogo";
 import Spinner from "./Spinner";
 
 const SELLER_NAV_ITEMS = [
@@ -34,17 +33,11 @@ export default function Sidebar({
     <aside className="w-full lg:w-60 shrink-0 bg-light-surface-container-low border-b lg:border-b-0 lg:border-r border-light-outline-variant p-4 flex flex-col justify-between gap-6 lg:sticky lg:top-0 lg:h-screen lg:overflow-y-auto">
       <div className="flex flex-col gap-6">
         <div className="flex items-center justify-between gap-2 px-2 py-1">
-          <div className="flex items-center gap-2.5">
-            <PrimaveraLogo className="w-9 h-9 shrink-0 shadow-xs" />
-            <div>
-              <p className="font-headline text-base font-semibold text-light-on-surface leading-tight">
-                Minimarket Primavera
-              </p>
-              <p className="text-[11px] font-semibold text-light-on-surface-variant tracking-wide">
-                Gestor de Ventas · Perú
-              </p>
-            </div>
-          </div>
+          <img
+            src="/logo.png"
+            alt="Minimarket Primavera"
+            className="w-28 lg:w-full rounded bg-white p-2"
+          />
 
           <button
             type="button"

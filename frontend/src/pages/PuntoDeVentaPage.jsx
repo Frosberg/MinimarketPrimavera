@@ -2,11 +2,13 @@ import { useEffect, useMemo, useState } from "react";
 import { CheckCircle2, Clock, Search, Trash2 } from "lucide-react";
 import { api, formatPEN } from "../api/client";
 import Alert from "../components/Alert";
+import Boleta from "../components/Boleta";
 import PrimaveraLogo from "../components/PrimaveraLogo";
 import Spinner from "../components/Spinner";
 
 const PAYMENT_METHODS = ["Efectivo", "Débito", "Crédito", "Transferencia"];
 const QUICK_CASH = [10, 20, 50, 100];
+const PRODUCTS_PER_PAGE = 12;
 
 export default function PuntoDeVentaPage() {
   const [productos, setProductos] = useState([]);
@@ -16,6 +18,7 @@ export default function PuntoDeVentaPage() {
 
   const [search, setSearch] = useState("");
   const [activeCategory, setActiveCategory] = useState("Todos");
+  const [visibleCount, setVisibleCount] = useState(PRODUCTS_PER_PAGE);
 
   const [cart, setCart] = useState([]);
   const [paymentMethod, setPaymentMethod] = useState("Efectivo");
@@ -23,6 +26,7 @@ export default function PuntoDeVentaPage() {
 
   const [submitting, setSubmitting] = useState(false);
   const [feedback, setFeedback] = useState(null);
+  const [boleta, setBoleta] = useState(null);
 
   const loadCatalog = async () => {
     setLoadingCatalog(true);
@@ -153,6 +157,7 @@ export default function PuntoDeVentaPage() {
         type: "success",
         message: `${res.message} (${paymentMethod})`,
       });
+      setBoleta(res.venta);
       setCart([]);
       await loadCatalog();
     } catch (err) {
@@ -193,7 +198,10 @@ export default function PuntoDeVentaPage() {
           <input
             type="search"
             value={search}
-            onChange={(e) => setSearch(e.target.value)}
+            onChange={(e) => {
+              setSearch(e.target.value);
+              setVisibleCount(PRODUCTS_PER_PAGE);
+            }}
             placeholder="Buscar producto, marca o SKU (ej. Gloria, Don Vittorio)..."
             className="w-full rounded border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-4 py-3 text-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary"
           />
@@ -210,7 +218,10 @@ export default function PuntoDeVentaPage() {
               <button
                 key={cat}
                 type="button"
-                onClick={() => setActiveCategory(cat)}
+                onClick={() => {
+                  setActiveCategory(cat);
+                  setVisibleCount(PRODUCTS_PER_PAGE);
+                }}
                 className={`px-3 py-1.5 rounded text-xs font-semibold transition-colors cursor-pointer ${
                   active
                     ? "bg-light-primary text-light-on-primary"
@@ -234,7 +245,7 @@ export default function PuntoDeVentaPage() {
           </div>
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 items-stretch">
-            {filteredProducts.map((prod) => (
+            {filteredProducts.slice(0, visibleCount).map((prod) => (
               <button
                 key={prod.id}
                 type="button"
@@ -275,6 +286,16 @@ export default function PuntoDeVentaPage() {
               </button>
             ))}
           </div>
+        )}
+
+        {!loadingCatalog && filteredProducts.length > visibleCount && (
+          <button
+            type="button"
+            onClick={() => setVisibleCount((n) => n + PRODUCTS_PER_PAGE)}
+            className="self-center px-5 py-2.5 rounded border border-light-primary bg-light-surface-container-lowest text-sm font-semibold text-light-primary hover:bg-light-surface-container-low transition-colors cursor-pointer"
+          >
+            Ver más productos ({filteredProducts.length - visibleCount} restantes)
+          </button>
         )}
       </section>
 
@@ -479,6 +500,8 @@ export default function PuntoDeVentaPage() {
           />
         )}
       </aside>
+
+      {boleta && <Boleta venta={boleta} onClose={() => setBoleta(null)} />}
     </div>
   );
 }

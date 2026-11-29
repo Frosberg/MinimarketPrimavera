@@ -93,15 +93,12 @@ export default function App() {
       />
 
       <main className="flex-1 p-4 sm:p-6 lg:p-8 max-w-7xl w-full mx-auto">
-        {user.rol === "administrador" ? (
+        {activeTab === "admin" && user.rol === "administrador" && (
           <AdminDashboardPage />
-        ) : (
-          <>
-            {activeTab === "pos" && <PuntoDeVentaPage />}
-            {activeTab === "historial" && <HistorialVentasPage user={user} />}
-            {activeTab === "cierre" && <ResumenCierrePage user={user} />}
-          </>
         )}
+        {activeTab === "pos" && <PuntoDeVentaPage />}
+        {activeTab === "historial" && <HistorialVentasPage user={user} />}
+        {activeTab === "cierre" && <ResumenCierrePage user={user} />}
       </main>
     </div>
   );

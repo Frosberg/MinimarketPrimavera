@@ -10,6 +10,9 @@ import { api, formatPEN } from "../api/client";
 import Alert from "../components/Alert";
 import Spinner from "../components/Spinner";
 
+// Fecha local en formato YYYY-MM-DD, el que usa <input type="date">
+const todayISO = () => new Date().toLocaleDateString("en-CA");
+
 const METHOD_FILTERS = [
   "Todas",
   "Efectivo",
@@ -20,7 +23,8 @@ const METHOD_FILTERS = [
 
 export default function HistorialVentasPage({ user }) {
   const [loading, setLoading] = useState(true);
-  const [fecha, setFecha] = useState("");
+  const [day, setDay] = useState(todayISO);
+  const [cerrada, setCerrada] = useState(false);
   const [kpis, setKpis] = useState({
     total_vendido: 0,
     boletas_completadas: 0,
@@ -41,8 +45,8 @@ export default function HistorialVentasPage({ user }) {
   const loadVentas = async (metodo = methodFilter, q = search) => {
     setLoading(true);
     try {
-      const data = await api.getVentas({ metodo, q });
-      setFecha(data.fecha);
+      const data = await api.getVentas({ metodo, q, fecha: day });
+      setCerrada(data.cerrada);
       setKpis(data.kpis);
       setVentas(data.ventas || []);
       setSelectedId((prev) => {
@@ -61,7 +65,7 @@ export default function HistorialVentasPage({ user }) {
 
   useEffect(() => {
     loadVentas(methodFilter, search);
-  }, [methodFilter]);
+  }, [methodFilter, day]);
 
   const handleSearchSubmit = (e) => {
     e.preventDefault();
@@ -100,15 +104,24 @@ export default function HistorialVentasPage({ user }) {
             Historial de ventas
           </h1>
           <p className="text-sm text-light-on-surface-variant mt-0.5">
-            Consulta las boletas emitidas hoy, filtra por método de pago o revisa
+            Consulta las boletas de cualquier día, filtra por método de pago o revisa
             el detalle.
           </p>
         </div>
         <div className="flex items-center gap-2 bg-light-surface-container-lowest border border-light-outline-variant rounded px-3 py-2">
           <Calendar className="h-4 w-4 text-light-primary" />
-          <span className="font-mono text-xs text-light-on-surface tabular-nums">
-            {fecha || "Hoy"} · Hoy
-          </span>
+          <input
+            type="date"
+            aria-label="Fecha del historial"
+            value={day}
+            max={todayISO()}
+            onChange={(e) => {
+              setDay(e.target.value || todayISO());
+              setFeedback(null);
+              setMotivo("");
+            }}
+            className="bg-transparent font-mono text-xs text-light-on-surface tabular-nums focus:outline-none cursor-pointer"
+          />
         </div>
       </header>
 
@@ -117,7 +130,7 @@ export default function HistorialVentasPage({ user }) {
         <article className="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded p-6 flex flex-col justify-between gap-2">
           <div className="flex items-center justify-between gap-2">
             <h2 className="text-xs font-semibold text-light-on-surface-variant">
-              Total vendido hoy
+              Total vendido
             </h2>
             <CircleDollarSign className="h-5 w-5 text-light-primary" />
           </div>
@@ -224,7 +237,7 @@ export default function HistorialVentasPage({ user }) {
             </div>
           ) : ventas.length === 0 ? (
             <div className="p-10 text-center text-sm text-light-on-surface-variant">
-              No hay boletas registradas hoy con estos filtros.
+              No hay boletas registradas en esta fecha con estos filtros.
             </div>
           ) : (
             <table className="w-full text-left border-collapse">
@@ -389,7 +402,11 @@ export default function HistorialVentasPage({ user }) {
 
               {selectedVenta.estado === "completada" && (
                 <footer className="flex flex-col gap-2 pt-3 border-t border-light-surface-container">
-                  {user.rol === "administrador" ? (
+                  {cerrada ? (
+                    <p className="text-xs text-light-on-surface-variant text-right">
+                      La caja de este día ya fue cerrada: no se puede anular.
+                    </p>
+                  ) : user.rol === "administrador" ? (
                     <>
                       <input
                         type="text"

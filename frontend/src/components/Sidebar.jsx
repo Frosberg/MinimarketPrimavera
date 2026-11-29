@@ -16,6 +16,7 @@ const SELLER_NAV_ITEMS = [
 
 const ADMIN_NAV_ITEMS = [
   { id: "admin", label: "Panel de administración", Icon: BarChart3 },
+  ...SELLER_NAV_ITEMS,
 ];
 
 export default function Sidebar({
@@ -30,7 +31,7 @@ export default function Sidebar({
   const navItems = isAdmin ? ADMIN_NAV_ITEMS : SELLER_NAV_ITEMS;
 
   return (
-    <aside className="w-full lg:w-60 shrink-0 bg-light-surface-container-low border-b lg:border-b-0 lg:border-r border-light-outline-variant p-4 flex flex-col justify-between gap-6 lg:min-h-screen">
+    <aside className="w-full lg:w-60 shrink-0 bg-light-surface-container-low border-b lg:border-b-0 lg:border-r border-light-outline-variant p-4 flex flex-col justify-between gap-6 lg:sticky lg:top-0 lg:h-screen lg:overflow-y-auto">
       <div className="flex flex-col gap-6">
         <div className="flex items-center justify-between gap-2 px-2 py-1">
           <div className="flex items-center gap-2.5">

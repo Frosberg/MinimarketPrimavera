@@ -86,10 +86,11 @@ export const api = {
 
   getNextSaleNumber: () => apiFetch("/api/ventas/next-number"),
 
-  getVentas: ({ metodo = "Todas", q = "" } = {}) => {
+  getVentas: ({ metodo = "Todas", q = "", fecha = "" } = {}) => {
     const params = new URLSearchParams();
     if (metodo && metodo !== "Todas") params.set("metodo", metodo);
     if (q) params.set("q", q);
+    if (fecha) params.set("fecha", fecha);
     const qs = params.toString();
     return apiFetch(`/api/ventas${qs ? `?${qs}` : ""}`);
   },

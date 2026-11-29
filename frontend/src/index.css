@@ -64,3 +64,21 @@
     color: var(--color-light-on-surface);
   }
 }
+
+/* Al imprimir solo sale la boleta */
+@media print {
+  body:has(.boleta-fondo) > #root,
+  .no-imprimir {
+    display: none !important;
+  }
+  .boleta-fondo {
+    position: static !important;
+    background: none !important;
+    padding: 0 !important;
+  }
+  .boleta-hoja {
+    max-height: none !important;
+    overflow: visible !important;
+    margin: 0 auto;
+  }
+}

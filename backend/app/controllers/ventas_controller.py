@@ -3,7 +3,7 @@ from decimal import Decimal, InvalidOperation
 from flask import Blueprint, g, jsonify, request
 from backend.app import db
 from backend.app.controllers.auth_controller import login_requerido
-from backend.app.models import Producto, Venta
+from backend.app.models import CierreCaja, Producto, Venta
 
 ventas_bp = Blueprint("ventas", __name__, url_prefix="/api/ventas")
 
@@ -21,6 +21,10 @@ def _ventas_del_dia(target_date: date | None = None):
     )
 
 
+def _caja_cerrada(fecha: date):
+    return CierreCaja.query.filter_by(fecha=fecha).first() is not None
+
+
 @ventas_bp.route("/next-number", methods=["GET"])
 @login_requerido
 def siguiente_boleta():
@@ -31,11 +35,17 @@ def siguiente_boleta():
 @ventas_bp.route("", methods=["GET"])
 @login_requerido
 def listar_ventas():
-    """Devuelve las ventas del día y sus KPIs, con filtros opcionales de método y búsqueda."""
+    """Devuelve las ventas de un día (hoy por defecto) y sus KPIs, con filtros opcionales de método y búsqueda."""
     metodo = (request.args.get("metodo") or "Todas").strip()
     q = (request.args.get("q") or "").strip().lower()
 
-    ventas_hoy = _ventas_del_dia()
+    fecha_raw = (request.args.get("fecha") or "").strip()
+    try:
+        fecha = date.fromisoformat(fecha_raw) if fecha_raw else date.today()
+    except ValueError:
+        return jsonify({"error": "Fecha no válida", "code": 400}), 400
+
+    ventas_hoy = _ventas_del_dia(fecha)
 
     completadas = [v for v in ventas_hoy if v.estado == "completada"]
     anuladas = [v for v in ventas_hoy if v.estado == "anulada"]
@@ -60,7 +70,8 @@ def listar_ventas():
         ]
 
     return jsonify({
-        "fecha": date.today().strftime("%d/%m/%Y"),
+        "fecha": fecha.strftime("%d/%m/%Y"),
+        "cerrada": _caja_cerrada(fecha),
         "kpis": {
             "total_vendido": round(total_vendido, 2),
             "boletas_completadas": len(completadas),
@@ -77,6 +88,9 @@ def listar_ventas():
 @login_requerido
 def crear_venta():
     """Registra una venta nueva desde el Punto de Venta y descuenta el stock."""
+    if _caja_cerrada(date.today()):
+        return jsonify({"error": "La caja de hoy ya fue cerrada: no se pueden registrar ventas", "code": 400}), 400
+
     data = request.get_json(silent=True)
     if not isinstance(data, dict):
         return jsonify({"error": "Se requiere un cuerpo JSON válido", "code": 400}), 400
@@ -134,6 +148,9 @@ def anular_venta(venta_id):
     venta = db.session.get(Venta, venta_id)
     if not venta:
         return jsonify({"error": "Boleta no encontrada", "code": 404}), 404
+
+    if _caja_cerrada(venta.fecha_hora.date()):
+        return jsonify({"error": "No se puede anular: la caja de ese día ya fue cerrada", "code": 400}), 400
 
     data = request.get_json(silent=True) or {}
     motivo = data.get("motivo") or "Anulación desde historial de ventas"

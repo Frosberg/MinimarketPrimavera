@@ -271,7 +271,7 @@ export default function PuntoDeVentaPage() {
                       {prod.nombre}
                     </h3>
                     <p className="font-mono text-[11px] text-light-outline mt-0.5">
-                      {prod.codigo} · {prod.categoria}
+                      {prod.codigo} · {prod.categoria} · Stock: {prod.stock_actual}
                     </p>
                   </div>
                 </div>

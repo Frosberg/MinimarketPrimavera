@@ -1,0 +1,7 @@
+{
+  "name": "minimarket-primavera-deploy",
+  "private": true,
+  "scripts": {
+    "heroku-postbuild": "npm --prefix frontend install --include=dev && npm --prefix frontend run build"
+  }
+}

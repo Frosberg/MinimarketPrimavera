@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --radius-sm: 0.75rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+
+  --color-success: #004526;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #C1FFD3;
+  --color-on-success-container: #00210F;
+
+  --color-warning: #984800;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FFDBC8;
+  --color-on-warning-container: #311300;
+
+  --color-light-primary: #004526;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #1B5E3A;
+  --color-light-on-primary-container: #92D5A8;
+
+  --color-light-secondary: #984800;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FF9245;
+  --color-light-on-secondary-container: #6B3100;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #F8FAF4;
+  --color-light-on-background: #191C19;
+  --color-light-surface: #F8FAF4;
+  --color-light-surface-dim: #D8DBD5;
+  --color-light-surface-bright: #F8FAF4;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F2F4EF;
+  --color-light-surface-container: #ECEFE9;
+  --color-light-surface-container-high: #E6E9E3;
+  --color-light-surface-container-highest: #E1E3DE;
+
+  --color-light-on-surface: #191C19;
+  --color-light-surface-variant: #DCE5DB;
+  --color-light-on-surface-variant: #404942;
+  --color-light-outline: #707971;
+  --color-light-outline-variant: #C0C9BF;
+
+  --font-display: "Fraunces", Georgia, serif;
+  --font-headline: "Fraunces", Georgia, serif;
+  --font-title: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+  }
+}

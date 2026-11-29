@@ -1,0 +1,2618 @@
+{
+  "fuente": "Plaza Vea",
+  "fecha_consulta": "2026-11-27",
+  "moneda": "PEN",
+  "stock_inicial": 25,
+  "productos": [
+    {
+      "codigo": "PV-100425976",
+      "nombre": "Aceite de Soya SAO Botella 900ml",
+      "categoria": "Abarrotes",
+      "precio": "6.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303072/20281565.jpg?v=639264188949200000",
+      "fuente_url": "https://www.plazavea.com.pe/aceite-de-soya-sao-botella-900ml-20281565/p"
+    },
+    {
+      "codigo": "PV-100383606",
+      "nombre": "Fideos DON VITTORIO Spaghetti Bolsa 950g",
+      "categoria": "Abarrotes",
+      "precio": "5.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35462680/20277768.jpg?v=639207697520670000",
+      "fuente_url": "https://www.plazavea.com.pe/fideos-don-vittorio-spaghetti-bolsa-950g-20277768/p"
+    },
+    {
+      "codigo": "PV-99941025",
+      "nombre": "Azúcar Rubia BELL'S Bolsa 5Kg",
+      "categoria": "Abarrotes",
+      "precio": "17.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35462624/20198553.jpg?v=639207697346270000",
+      "fuente_url": "https://www.plazavea.com.pe/azucar-rubia-bells-bolsa-5kg-20198553/p"
+    },
+    {
+      "codigo": "PV-1572",
+      "nombre": "Azúcar Rubia DULFINA Bolsa 1Kg",
+      "categoria": "Abarrotes",
+      "precio": "4.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/26947514/20085254.jpg?v=638236224405030000",
+      "fuente_url": "https://www.plazavea.com.pe/azucar-rubia-dulfina-bolsa-1-kg/p"
+    },
+    {
+      "codigo": "PV-1373",
+      "nombre": "Galletas de Soda SAN JORGE Paquete 7un",
+      "categoria": "Abarrotes",
+      "precio": "2.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/25835356/502139.jpg?v=639235239744200000",
+      "fuente_url": "https://www.plazavea.com.pe/galletas-de-soda-san-jorge-paquete-7un/p"
+    },
+    {
+      "codigo": "PV-102355687",
+      "nombre": "Aceite Vegetal PRIMOR Premium Botella 1.8L",
+      "categoria": "Abarrotes",
+      "precio": "18.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36580609/20714395.jpg?v=639300030330030000",
+      "fuente_url": "https://www.plazavea.com.pe/aceite-vegetal-primor-premium-botella-18l-20714395/p"
+    },
+    {
+      "codigo": "PV-101840721",
+      "nombre": "Filete de Atún en Agua BELL'S Lata 140g",
+      "categoria": "Abarrotes",
+      "precio": "4.30",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35462904/20568242.jpg?v=639289679465000000",
+      "fuente_url": "https://www.plazavea.com.pe/filete-de-atun-en-agua-bells-lata-140g-20568242/p"
+    },
+    {
+      "codigo": "PV-101840720",
+      "nombre": "Trozos de Atún en Aceite BELL'S Lata 140g",
+      "categoria": "Abarrotes",
+      "precio": "4.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34469331/20568244.jpg?v=639130811740270000",
+      "fuente_url": "https://www.plazavea.com.pe/trozos-de-atun-en-aceite-bells-lata-140g-20568244/p"
+    },
+    {
+      "codigo": "PV-101443980",
+      "nombre": "Fideos Tornillo DON VITTORIO Bolsa 250g",
+      "categoria": "Abarrotes",
+      "precio": "1.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35462845/20501443.jpg?v=639207698103600000",
+      "fuente_url": "https://www.plazavea.com.pe/fideos-tornillo-don-vittorio-bolsa-250g-20501443/p"
+    },
+    {
+      "codigo": "PV-101190089",
+      "nombre": "Arroz Extra Añejo Premium FARAÓN Bolsa 10Kg",
+      "categoria": "Abarrotes",
+      "precio": "44.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34333994/20147595.jpg?v=639195504398970000",
+      "fuente_url": "https://www.plazavea.com.pe/arroz-extra-anejo-premium-faraon-bolsa-10-kg/p"
+    },
+    {
+      "codigo": "PV-100492891",
+      "nombre": "Salsa de Tomate POMAROLA Doypack 290g",
+      "categoria": "Abarrotes",
+      "precio": "3.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/18082705/20284370.jpg?v=637992355891670000",
+      "fuente_url": "https://www.plazavea.com.pe/salsa-de-tomate-pomarola-doypack-290g/p"
+    },
+    {
+      "codigo": "PV-100470721",
+      "nombre": "Trozos de Atún PRIMOR en Aceite Vegetal Lata 140g",
+      "categoria": "Abarrotes",
+      "precio": "5.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30632036/20283088.jpg?v=638758944902100000",
+      "fuente_url": "https://www.plazavea.com.pe/trozos-de-atun-primor-en-aceite-vegetal-lata-140g/p"
+    },
+    {
+      "codigo": "PV-100470717",
+      "nombre": "Filete de Atún CAMPOMAR en Aceite Vegetal Lata 150g",
+      "categoria": "Abarrotes",
+      "precio": "5.10",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/16021094/20283079.jpg?v=639137726028100000",
+      "fuente_url": "https://www.plazavea.com.pe/filete-de-atun-campomar-en-aceite-lata-150g/p"
+    },
+    {
+      "codigo": "PV-100454668",
+      "nombre": "Galletas Saladas FIELD Soda Paquete 6un",
+      "categoria": "Abarrotes",
+      "precio": "3.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/31462867/20282832.jpg?v=639235240045730000",
+      "fuente_url": "https://www.plazavea.com.pe/galletas-soda-field-bolsa-6un/p"
+    },
+    {
+      "codigo": "PV-100428816",
+      "nombre": "Fideos Spaghetti MOLITALIA Bolsa 950g",
+      "categoria": "Abarrotes",
+      "precio": "3.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36750025/20281991.jpg?v=639294234299830000",
+      "fuente_url": "https://www.plazavea.com.pe/fideos-spaghetti-molitalia-bolsa-950g-20281991/p"
+    },
+    {
+      "codigo": "PV-28919",
+      "nombre": "Fideos NICOLINI Spaghetti Bolsa 1Kg",
+      "categoria": "Abarrotes",
+      "precio": "3.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30708224/20142784.jpg?v=638764128519230000",
+      "fuente_url": "https://www.plazavea.com.pe/fideo-spaghetti-nicolini-bolsa-1kg/p"
+    },
+    {
+      "codigo": "PV-28310",
+      "nombre": "Arroz Extra FARAON Bolsa 750g",
+      "categoria": "Abarrotes",
+      "precio": "3.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34333602/20139618.jpg?v=639124918642430000",
+      "fuente_url": "https://www.plazavea.com.pe/arroz-extra-faraon-bolsa-750g/p"
+    },
+    {
+      "codigo": "PV-28308",
+      "nombre": "Arroz Extra Añejo FARAON Naranja Bolsa 5kg",
+      "categoria": "Abarrotes",
+      "precio": "23.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34333890/20139617.jpg?v=639124920220070000",
+      "fuente_url": "https://www.plazavea.com.pe/arroz-extra-faraon-bolsa-5kg/p"
+    },
+    {
+      "codigo": "PV-26702",
+      "nombre": "Sal Marina EMSAL Mesa Bolsa 1Kg",
+      "categoria": "Abarrotes",
+      "precio": "2.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34330762/20130448.jpg?v=639124900616800000",
+      "fuente_url": "https://www.plazavea.com.pe/sal-marina-emsal-mesa-bolsa-1kg/p"
+    },
+    {
+      "codigo": "PV-26696",
+      "nombre": "Sal Marina EMSAL Cocina Bolsa 1Kg",
+      "categoria": "Abarrotes",
+      "precio": "2.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34330763/20130447.jpg?v=639124900626000000",
+      "fuente_url": "https://www.plazavea.com.pe/sal-marina-emsal-cocina-bolsa-1kg/p"
+    },
+    {
+      "codigo": "PV-3966",
+      "nombre": "Maíz Pop Corn COSTEÑO Bolsa 500g",
+      "categoria": "Abarrotes",
+      "precio": "3.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/27552448/998185.jpg?v=638313121120600000",
+      "fuente_url": "https://www.plazavea.com.pe/maiz-pop-corn-costeno-bolsa-500g/p"
+    },
+    {
+      "codigo": "PV-3963",
+      "nombre": "Lenteja COSTEÑO Bolsa 500g",
+      "categoria": "Abarrotes",
+      "precio": "5.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/27552452/995413.jpg?v=638313121359870000",
+      "fuente_url": "https://www.plazavea.com.pe/lenteja-costeno-bolsa-500g/p"
+    },
+    {
+      "codigo": "PV-3358",
+      "nombre": "Fideos para Ensalada Tornillo MOLITALIA Bolsa 250g",
+      "categoria": "Abarrotes",
+      "precio": "2.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34695335/20092917.jpg?v=639149094450370000",
+      "fuente_url": "https://www.plazavea.com.pe/fideos-tornillo-especial-molitalia-pasta-para-ensalada-bolsa-250g/p"
+    },
+    {
+      "codigo": "PV-1896",
+      "nombre": "Galletas FIELD Vainilla Paquete 6un",
+      "categoria": "Abarrotes",
+      "precio": "5.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/29033244/243940.jpg?v=639259521295230000",
+      "fuente_url": "https://www.plazavea.com.pe/galleta-vainilla-field-paquete-6un/p"
+    },
+    {
+      "codigo": "PV-983",
+      "nombre": "Azúcar Rubia DULFINA Bolsa 5Kg",
+      "categoria": "Abarrotes",
+      "precio": "20.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/26947513/20084094.jpg?v=639196593360770000",
+      "fuente_url": "https://www.plazavea.com.pe/azucar-rubia-dulfina-bolsa-5-kg/p"
+    },
+    {
+      "codigo": "PV-962",
+      "nombre": "Duraznos en Almíbar ARICA Lata 820g",
+      "categoria": "Abarrotes",
+      "precio": "7.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36400170/965773.jpg?v=639293137607330000",
+      "fuente_url": "https://www.plazavea.com.pe/durazno-en-conserva-santis-arica-en-almibar-lata-820gr-965773/p"
+    },
+    {
+      "codigo": "PV-836",
+      "nombre": "Arroz Extra COSTEÑO Bolsa 5Kg",
+      "categoria": "Abarrotes",
+      "precio": "21.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/27552451/641425.jpg?v=638313121271170000",
+      "fuente_url": "https://www.plazavea.com.pe/arroz-extra-costeno-bolsa-5kg/p"
+    },
+    {
+      "codigo": "PV-762",
+      "nombre": "Aceite Vegetal BELL'S Botella 900ml",
+      "categoria": "Abarrotes",
+      "precio": "5.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36302693/959308.jpg?v=639307861571470000",
+      "fuente_url": "https://www.plazavea.com.pe/aceite-vegetal-bells-botella-900ml-959308/p"
+    },
+    {
+      "codigo": "PV-102412689",
+      "nombre": "Canasta Navideña ROJA x unid",
+      "categoria": "Abarrotes",
+      "precio": "33.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36580946/20659652.jpg?v=639286345780770000",
+      "fuente_url": "https://www.plazavea.com.pe/canasta-roja-plaza-vea-navidad-2026-20659652/p"
+    },
+    {
+      "codigo": "PV-101925007",
+      "nombre": "Galletas VICTORIA Margarita Paquete 6un",
+      "categoria": "Abarrotes",
+      "precio": "4.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34475502/20570316.jpg?v=639130834086000000",
+      "fuente_url": "https://www.plazavea.com.pe/galletas-victoria-margarita-paquete-6un-20570316/p"
+    },
+    {
+      "codigo": "PV-101840719",
+      "nombre": "Filete de Atún en Aceite BELL'S Lata 140g",
+      "categoria": "Abarrotes",
+      "precio": "4.30",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35462903/20568243.jpg?v=639207698320100000",
+      "fuente_url": "https://www.plazavea.com.pe/filete-de-atun-en-aceite-bells-lata-140g-20568243/p"
+    },
+    {
+      "codigo": "PV-101840696",
+      "nombre": "Fideos Tornillo DON VITTORIO Bolsa 500g",
+      "categoria": "Abarrotes",
+      "precio": "3.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35462909/20569233.jpg?v=639207698343370000",
+      "fuente_url": "https://www.plazavea.com.pe/fideos-tornillo-don-vittorio-bolsa-500g-20569233/p"
+    },
+    {
+      "codigo": "PV-101575658",
+      "nombre": "Mayonesa ALACENA Doypack 235g",
+      "categoria": "Abarrotes",
+      "precio": "7.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/31918829/20506750.jpg?v=639232740444800000",
+      "fuente_url": "https://www.plazavea.com.pe/mayonesa-alacena-doypack-235g/p"
+    },
+    {
+      "codigo": "PV-101442457",
+      "nombre": "Fideo Canuto Chico DON VITTORIO Bolsa 250g",
+      "categoria": "Abarrotes",
+      "precio": "1.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35462869/20503661.jpg?v=639207698198800000",
+      "fuente_url": "https://www.plazavea.com.pe/fideo-canuto-chico-don-vittorio-bolsa-250g-20503661/p"
+    },
+    {
+      "codigo": "PV-101442260",
+      "nombre": "Fideos Canuto Rayado DON VITTORIO Bolsa 250g",
+      "categoria": "Abarrotes",
+      "precio": "1.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35462830/20501420.jpg?v=639207698052830000",
+      "fuente_url": "https://www.plazavea.com.pe/fideos-canuto-rayado-don-vittorio-bolsa-250g-20501420/p"
+    },
+    {
+      "codigo": "PV-100772586",
+      "nombre": "Arroz Extra GRAN CHALAN Añejo Bolsa 5Kg",
+      "categoria": "Abarrotes",
+      "precio": "21.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36190584/20356924.jpg?v=639256862592300000",
+      "fuente_url": "https://www.plazavea.com.pe/arroz-extra-gran-chalan-anejo-bolsa-5kg-20356924/p"
+    },
+    {
+      "codigo": "PV-100693841",
+      "nombre": "Galletas Saladas RITZ sabor Original Paquete 6un",
+      "categoria": "Abarrotes",
+      "precio": "4.30",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30364828/20355481.jpg?v=639150597091900000",
+      "fuente_url": "https://www.plazavea.com.pe/galletas-saladas-ritz-bolsa-20g-paquete-6un/p"
+    },
+    {
+      "codigo": "PV-100685949",
+      "nombre": "Sopa Instántanea AJINOMEN Sabor a Gallina Bolsa 80g",
+      "categoria": "Abarrotes",
+      "precio": "1.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/26507624/20354533.jpg?v=638212901082800000",
+      "fuente_url": "https://www.plazavea.com.pe/sopa-instantanea-ajinomen-sabor-a-gallina-bolsa-80g/p"
+    },
+    {
+      "codigo": "PV-100673761",
+      "nombre": "Filete de Atún en Agua CAMPOMAR Lata 150g",
+      "categoria": "Abarrotes",
+      "precio": "5.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/26232485/20353584.jpg?v=638187847433200000",
+      "fuente_url": "https://www.plazavea.com.pe/filete-de-atun-en-agua-campomar-lata-150g/p"
+    },
+    {
+      "codigo": "PV-100534596",
+      "nombre": "Lomos de Atún en Aceite Vegetal CAMPOMAR Lata 150g",
+      "categoria": "Abarrotes",
+      "precio": "4.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/25710953/20326488.jpg?v=638122177035330000",
+      "fuente_url": "https://www.plazavea.com.pe/lomos-de-atun-en-aceite-vegetal-campomar-lata-150g/p"
+    },
+    {
+      "codigo": "PV-100512179",
+      "nombre": "Filete de Atún PRIMOR en Aceite Vegetal Lata 140g",
+      "categoria": "Abarrotes",
+      "precio": "5.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30632037/20314529.jpg?v=639137725091370000",
+      "fuente_url": "https://www.plazavea.com.pe/filete-de-atun-primor-en-aceite-vegetal-lata-140g/p"
+    },
+    {
+      "codigo": "PV-100506801",
+      "nombre": "Mayonesa ALACENA Doypack 850g",
+      "categoria": "Abarrotes",
+      "precio": "16.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30426066/20314552.jpg?v=638761210743600000",
+      "fuente_url": "https://www.plazavea.com.pe/mayonesa-alacena-doypack-850g/p"
+    },
+    {
+      "codigo": "PV-100492878",
+      "nombre": "Trozos de Atún en Aceite Vegetal CAMPOMAR Lata 150g",
+      "categoria": "Abarrotes",
+      "precio": "5.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/31257508/20283911.jpg?v=638809920951400000",
+      "fuente_url": "https://www.plazavea.com.pe/trozos-de-atun-en-aceite-vegetal-campomar-lata-150g/p"
+    },
+    {
+      "codigo": "PV-100425977",
+      "nombre": "Aceite Vegetal COCINERO Botella 900ml",
+      "categoria": "Abarrotes",
+      "precio": "8.60",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303078/20281567.jpg?v=639264188967730000",
+      "fuente_url": "https://www.plazavea.com.pe/aceite-vegetal-cocinero-botella-900ml-20281567/p"
+    },
+    {
+      "codigo": "PV-100330084",
+      "nombre": "Galletas OREO Original Paquete 12un",
+      "categoria": "Abarrotes",
+      "precio": "7.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34815066/20258250.jpg?v=639259521586700000",
+      "fuente_url": "https://www.plazavea.com.pe/galleta-oreo-twelve-paquete-432g/p"
+    },
+    {
+      "codigo": "PV-100125767",
+      "nombre": "Lentejas BELL'S Bolsa 500g",
+      "categoria": "Abarrotes",
+      "precio": "4.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/2344142/20220362.jpg?v=637662971812000000",
+      "fuente_url": "https://www.plazavea.com.pe/lentejas-bells-bolsa-500g/p"
+    },
+    {
+      "codigo": "PV-100123024",
+      "nombre": "Lenteja Bebé BELL'S Bolsa 500g",
+      "categoria": "Abarrotes",
+      "precio": "4.10",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36522447/20220358.jpg?v=639281562753330000",
+      "fuente_url": "https://www.plazavea.com.pe/lenteja-bebe-bells-bolsa-500g-20220358/p"
+    },
+    {
+      "codigo": "PV-100123022",
+      "nombre": "Arverja Partida BELL'S Bolsa 500g",
+      "categoria": "Abarrotes",
+      "precio": "2.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36522446/20220365.jpg?v=639281562750070000",
+      "fuente_url": "https://www.plazavea.com.pe/arverja-partida-bells-bolsa-500g-20220365/p"
+    },
+    {
+      "codigo": "PV-100091888",
+      "nombre": "Aceite Vegetal PRIMOR Clásico Botella 1.8L",
+      "categoria": "Abarrotes",
+      "precio": "16.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303008/20235718.jpg?v=639264188722630000",
+      "fuente_url": "https://www.plazavea.com.pe/aceite-vegetal-primor-clasico-botella-18l-20235718/p"
+    },
+    {
+      "codigo": "PV-60848",
+      "nombre": "Azúcar Rubia CARTAVIO Bolsa 5Kg",
+      "categoria": "Abarrotes",
+      "precio": "24.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/28650078/20184801.jpg?v=639069431200830000",
+      "fuente_url": "https://www.plazavea.com.pe/azucar-rubia-cartavio-bolsa-5kg/p"
+    },
+    {
+      "codigo": "PV-41705",
+      "nombre": "Frutos Secos VILLA NATURA Cocktail Premium Bolsa 150g",
+      "categoria": "Abarrotes",
+      "precio": "8.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/2273455/20160317.jpg?v=639311373009630000",
+      "fuente_url": "https://www.plazavea.com.pe/frutos-secos-villa-natura-premium-cocktail-bolsa-150g/p"
+    },
+    {
+      "codigo": "PV-28922",
+      "nombre": "Fideos NICOLINI Tallarín Grueso Bolsa 1kg",
+      "categoria": "Abarrotes",
+      "precio": "3.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30708217/20142785.jpg?v=638764128435670000",
+      "fuente_url": "https://www.plazavea.com.pe/fideo-tallarin-grueso-nicolini-bolsa-1kg/p"
+    },
+    {
+      "codigo": "PV-24967",
+      "nombre": "Arroz Superior PAISANA Bolsa 1Kg",
+      "categoria": "Abarrotes",
+      "precio": "4.30",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/561148/20130999.jpg?v=637427421718700000",
+      "fuente_url": "https://www.plazavea.com.pe/arroz-superior-paisana-bolsa-1kg/p"
+    },
+    {
+      "codigo": "PV-24048",
+      "nombre": "Arroz Superior PAISANA Bolsa 5Kg",
+      "categoria": "Abarrotes",
+      "precio": "18.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34331983/20130591.jpg?v=639124909523430000",
+      "fuente_url": "https://www.plazavea.com.pe/arroz-superior-paisana-bolsa-5kg/p"
+    },
+    {
+      "codigo": "PV-5734",
+      "nombre": "Mayonesa ALACENA Doypack 475g",
+      "categoria": "Abarrotes",
+      "precio": "11.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30426040/994931.jpg?v=638730875297270000",
+      "fuente_url": "https://www.plazavea.com.pe/mayonesa-alacena-doypack-475g/p"
+    },
+    {
+      "codigo": "PV-5698",
+      "nombre": "Salsa Roja DON VITTORIO Doypack 400g",
+      "categoria": "Abarrotes",
+      "precio": "6.09",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36115416/20074898.jpg?v=639246684365230000",
+      "fuente_url": "https://www.plazavea.com.pe/salsa-roja-don-vittorio-doypack-400g-20074898/p"
+    },
+    {
+      "codigo": "PV-4628",
+      "nombre": "Arveja Verde COSTEÑO Bolsa 500g",
+      "categoria": "Abarrotes",
+      "precio": "3.60",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/27552453/995414.jpg?v=638313121406730000",
+      "fuente_url": "https://www.plazavea.com.pe/arveja-verde-costeno-bolsa-500g/p"
+    },
+    {
+      "codigo": "PV-4608",
+      "nombre": "Sémola MOLITALIA Bolsa 200g",
+      "categoria": "Abarrotes",
+      "precio": "1.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34331973/20010854.jpg?v=639124909449770000",
+      "fuente_url": "https://www.plazavea.com.pe/semola-molitalia-bolsa-200g/p"
+    },
+    {
+      "codigo": "PV-3965",
+      "nombre": "Frijol Canario COSTEÑO Bolsa 500g",
+      "categoria": "Abarrotes",
+      "precio": "7.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/27552455/995418.jpg?v=638313121530870000",
+      "fuente_url": "https://www.plazavea.com.pe/frijol-canario-costeno-bolsa-500g/p"
+    },
+    {
+      "codigo": "PV-3841",
+      "nombre": "Fideos DON VITTORIO Cabello de Ángel Bolsa 250g",
+      "categoria": "Abarrotes",
+      "precio": "1.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35462563/780698.jpg?v=639207697096030000",
+      "fuente_url": "https://www.plazavea.com.pe/fideos-don-vittorio-cabello-de-angel-bolsa-250g-780698/p"
+    },
+    {
+      "codigo": "PV-3840",
+      "nombre": "Fideos Cabello de Ángel NICOLINI Bolsa 250g",
+      "categoria": "Abarrotes",
+      "precio": "1.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/31462745/992933.jpg?v=638852256941700000",
+      "fuente_url": "https://www.plazavea.com.pe/cabello-de-angel-nicolini-bolsa-250g/p"
+    },
+    {
+      "codigo": "PV-1998",
+      "nombre": "Galleta VICTORIA Soda V Original Empaque 35g Paquete 6un",
+      "categoria": "Abarrotes",
+      "precio": "3.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/15551443/20048771.jpg?v=639258849716600000",
+      "fuente_url": "https://www.plazavea.com.pe/galleta-victoria-soda-v-original-empaque-35g-paquete-6un/p"
+    },
+    {
+      "codigo": "PV-739",
+      "nombre": "Aceite de Soya BELL'S Botella 900ml",
+      "categoria": "Abarrotes",
+      "precio": "5.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303688/21592.jpg?v=639264191655930000",
+      "fuente_url": "https://www.plazavea.com.pe/aceite-de-soya-bells-botella-900ml-21592/p"
+    },
+    {
+      "codigo": "PV-510",
+      "nombre": "Duraznos por Mitades ACONCAGUA Lata 822g",
+      "categoria": "Abarrotes",
+      "precio": "9.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34330611/41508.jpg?v=639124899309030000",
+      "fuente_url": "https://www.plazavea.com.pe/duraznos-en-mitades-aconcagua-lata-822g/p"
+    },
+    {
+      "codigo": "PV-506",
+      "nombre": "Arroz Extra Añejo VALLENORTE Gran Reserva Bolsa 5Kg",
+      "categoria": "Abarrotes",
+      "precio": "22.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34331982/32119.jpg?v=639124909515000000",
+      "fuente_url": "https://www.plazavea.com.pe/arroz-extra-vallenorte-bolsa-5kg/p"
+    },
+    {
+      "codigo": "PV-102412715",
+      "nombre": "Canasta Navideña DORADA x unid",
+      "categoria": "Abarrotes",
+      "precio": "54.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36580943/20659650.jpg?v=639286347666630000",
+      "fuente_url": "https://www.plazavea.com.pe/canasta-dorada-plaza-vea-navidad-2026-20659650/p"
+    },
+    {
+      "codigo": "PV-102412714",
+      "nombre": "Canasta Navideña AZUL x unid",
+      "categoria": "Abarrotes",
+      "precio": "74.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36580940/20659649.jpg?v=639286344966500000",
+      "fuente_url": "https://www.plazavea.com.pe/canasta-azul-plaza-vea-navidad-2026-20659649/p"
+    },
+    {
+      "codigo": "PV-102022609",
+      "nombre": "Trozos de Atún en Aceite BELL'S Lata 140g Paquete 4un",
+      "categoria": "Abarrotes",
+      "precio": "15.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34447874/20571510.jpg?v=639130111162770000",
+      "fuente_url": "https://www.plazavea.com.pe/trozos-de-atun-en-aceite-bells-lata-140g-paquete-4un-20571510/p"
+    },
+    {
+      "codigo": "PV-101944387",
+      "nombre": "Frijol Canario BELL'S Bolsa 500g",
+      "categoria": "Abarrotes",
+      "precio": "6.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36789009/20538528.jpg?v=639298402779430000",
+      "fuente_url": "https://www.plazavea.com.pe/frijol-canario-bells-bolsa-500g-20538528/p"
+    },
+    {
+      "codigo": "PV-101840695",
+      "nombre": "Fideos Tornillo MOLITALIA Molikids Bolsa 220g",
+      "categoria": "Abarrotes",
+      "precio": "1.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34471375/20569232.jpg?v=639130821312930000",
+      "fuente_url": "https://www.plazavea.com.pe/fideos-tornillo-molitalia-molikids-bolsa-220g-20569232/p"
+    },
+    {
+      "codigo": "PV-101722585",
+      "nombre": "Fideo Tallarín MOLITALIA Bolsa 950g",
+      "categoria": "Abarrotes",
+      "precio": "3.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/32688532/20566607.jpg?v=638967068938370000",
+      "fuente_url": "https://www.plazavea.com.pe/fideo-tallarin-molitalia-bolsa-950g/p"
+    },
+    {
+      "codigo": "PV-101442263",
+      "nombre": "Fideos Codo Chico DON VITTORIO Bolsa 250g",
+      "categoria": "Abarrotes",
+      "precio": "1.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35462848/20501496.jpg?v=639207698115770000",
+      "fuente_url": "https://www.plazavea.com.pe/fideos-codo-chico-don-vittorio-bolsa-250g-20501496/p"
+    },
+    {
+      "codigo": "PV-101424809",
+      "nombre": "Fideos DON VITTORIO Fetuccini Bolsa 500g",
+      "categoria": "Abarrotes",
+      "precio": "3.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35462833/20501421.jpg?v=639207698062670000",
+      "fuente_url": "https://www.plazavea.com.pe/fideos-don-vittorio-fetuccini-bolsa-500g-20501421/p"
+    },
+    {
+      "codigo": "PV-101237119",
+      "nombre": "Marshmallows Vainilla OLE OLE Bolsa 50un",
+      "categoria": "Abarrotes",
+      "precio": "6.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36400496/20468170.jpg?v=639274228302870000",
+      "fuente_url": "https://www.plazavea.com.pe/marshmallows-vainilla-ole-ole-bolsa-50un-20468170/p"
+    },
+    {
+      "codigo": "PV-101137837",
+      "nombre": "Fideos NICOLINI Rigatoni Bolsa 250g",
+      "categoria": "Abarrotes",
+      "precio": "1.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30708282/20463609.jpg?v=638764130125000000",
+      "fuente_url": "https://www.plazavea.com.pe/fideos-nicolini-rigatoni-bolsa-250g/p"
+    },
+    {
+      "codigo": "PV-101137835",
+      "nombre": "Fideos NICOLINI Tornillo Bolsa 250g",
+      "categoria": "Abarrotes",
+      "precio": "1.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/31463059/20463608.jpg?v=638852265857100000",
+      "fuente_url": "https://www.plazavea.com.pe/fideos-nicolini-tornillo-bolsa-250g/p"
+    },
+    {
+      "codigo": "PV-101137834",
+      "nombre": "Fideos NICOLINI Codo Rayado Bolsa 250g",
+      "categoria": "Abarrotes",
+      "precio": "1.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/31463057/20463610.jpg?v=638852265795830000",
+      "fuente_url": "https://www.plazavea.com.pe/fideos-nicolini-codo-rayado-bolsa-250g/p"
+    },
+    {
+      "codigo": "PV-100832306",
+      "nombre": "Arroz Añejo Extra COSTEÑO Bolsa 5Kg",
+      "categoria": "Abarrotes",
+      "precio": "21.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36255648/20385716.jpg?v=639263801788570000",
+      "fuente_url": "https://www.plazavea.com.pe/arroz-anejo-extra-costeno-bolsa-5kg-20385716/p"
+    },
+    {
+      "codigo": "PV-100736759",
+      "nombre": "Durazno en Mitades BELL'S Lata 820g",
+      "categoria": "Abarrotes",
+      "precio": "6.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36415922/20255123.jpg?v=639275841264400000",
+      "fuente_url": "https://www.plazavea.com.pe/durazno-en-mitades-bells-lata-820g-20255123/p"
+    },
+    {
+      "codigo": "PV-100685950",
+      "nombre": "Sopa Instántanea AJINOMEN Sabor a Pollo Bolsa 80g",
+      "categoria": "Abarrotes",
+      "precio": "1.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/26507625/20354535.jpg?v=638212901143170000",
+      "fuente_url": "https://www.plazavea.com.pe/sopa-instantanea-ajinomen-sabor-a-pollo-bolsa-80g/p"
+    },
+    {
+      "codigo": "PV-100685948",
+      "nombre": "Sopa Instántanea AJINOMEN Sabor a Gallina Picante Bolsa 80g",
+      "categoria": "Abarrotes",
+      "precio": "1.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/26507623/20354532.jpg?v=638212901044470000",
+      "fuente_url": "https://www.plazavea.com.pe/sopa-instantanea-ajinomen-sabor-a-gallina-picante-bolsa-80g/p"
+    },
+    {
+      "codigo": "PV-100673748",
+      "nombre": "Papas INKA CHIPS con Sal de Mar Bolsa 135g",
+      "categoria": "Abarrotes",
+      "precio": "6.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/27427642/20329663.jpg?v=638282895816630000",
+      "fuente_url": "https://www.plazavea.com.pe/papas-inka-chips-con-sal-de-mar-bolsa-135g/p"
+    },
+    {
+      "codigo": "PV-100665269",
+      "nombre": "Galletas Saladas CLUB SOCIAL sabor Original Paquete 6un",
+      "categoria": "Abarrotes",
+      "precio": "4.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/31462878/20353014.jpg?v=638983843534930000",
+      "fuente_url": "https://www.plazavea.com.pe/galleta-club-social-original-bolsa-144g/p"
+    },
+    {
+      "codigo": "PV-100549278",
+      "nombre": "Filete de Atún PRIMOR en Agua 140g",
+      "categoria": "Abarrotes",
+      "precio": "5.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30632038/20328065.jpg?v=638758945006370000",
+      "fuente_url": "https://www.plazavea.com.pe/filete-de-atun-primor-en-agua-140g/p"
+    },
+    {
+      "codigo": "PV-100492860",
+      "nombre": "Chocolate COSTA Vizzio Caja 63g",
+      "categoria": "Abarrotes",
+      "precio": "4.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34361075/20283849.jpg?v=639125051661930000",
+      "fuente_url": "https://www.plazavea.com.pe/chocolate-costa-vizzio-caja-63g/p"
+    },
+    {
+      "codigo": "PV-5382",
+      "nombre": "Agua Mineral SAN MATEO Sin Gas Bidón 7L",
+      "categoria": "Bebidas",
+      "precio": "7.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36302740/20063486.jpg?v=639264187618330000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-mineral-san-mateo-sin-gas-bidon-7l-20063486/p"
+    },
+    {
+      "codigo": "PV-5280",
+      "nombre": "Agua de Mesa SAN LUIS Sin Gas Bidón 7L",
+      "categoria": "Bebidas",
+      "precio": "5.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36302698/945088.jpg?v=639264187438400000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-de-mesa-san-luis-sin-gas-bidon-7l-945088/p"
+    },
+    {
+      "codigo": "PV-4839",
+      "nombre": "Agua de Mesa CIELO sin Gas Bidón 7L",
+      "categoria": "Bebidas",
+      "precio": "6.30",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36726820/118275.jpg?v=639293245750200000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-de-mesa-cielo-sin-gas-bidon-7l-118275/p"
+    },
+    {
+      "codigo": "PV-50307",
+      "nombre": "Agua de Mesa SAN CARLOS sin Gas Botella 500ml Paquete 20un",
+      "categoria": "Bebidas",
+      "precio": "13.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36771034/20173636.jpg?v=639295831230830000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-de-mesa-san-carlos-sin-gas-botella-500ml-paquete-20un-20173636/p"
+    },
+    {
+      "codigo": "PV-43027",
+      "nombre": "Gaseosa INCA KOLA sin Azúcar Botella 300ml Paquete 6un",
+      "categoria": "Bebidas",
+      "precio": "9.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36302852/20136609.jpg?v=639264188072770000",
+      "fuente_url": "https://www.plazavea.com.pe/gaseosa-inca-kola-sin-azucar-botella-300ml-paquete-6un-20136609/p"
+    },
+    {
+      "codigo": "PV-42898",
+      "nombre": "Gaseosa COCA COLA sin Azúcar Botella 300ml Paquete 6un",
+      "categoria": "Bebidas",
+      "precio": "9.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36302844/20136607.jpg?v=639264188033830000",
+      "fuente_url": "https://www.plazavea.com.pe/gaseosa-coca-cola-sin-azucar-botella-300ml-paquete-6un-20136607/p"
+    },
+    {
+      "codigo": "PV-5316",
+      "nombre": "Cerveza PILSEN Lata 355ml Pack 12un",
+      "categoria": "Bebidas",
+      "precio": "40.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34708815/979253.jpg?v=639149958323670000",
+      "fuente_url": "https://www.plazavea.com.pe/cerveza-pilsen-12-pack-lata-355ml/p"
+    },
+    {
+      "codigo": "PV-5158",
+      "nombre": "Agua de Mesa SAN LUIS Sin Gas Caja 20L",
+      "categoria": "Bebidas",
+      "precio": "22.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303679/3936.jpg?v=639264191591800000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-de-mesa-san-luis-sin-gas-caja-20l-3936/p"
+    },
+    {
+      "codigo": "PV-5004",
+      "nombre": "Agua de Mesa CIELO sin Gas Caja 20L",
+      "categoria": "Bebidas",
+      "precio": "22.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36726821/20039976.jpg?v=639293245753670000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-de-mesa-cielo-sin-gas-caja-20l-20039976/p"
+    },
+    {
+      "codigo": "PV-101980655",
+      "nombre": "Agua sin Gas SAN LUIS Botella 3L",
+      "categoria": "Bebidas",
+      "precio": "3.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36771144/20571520.jpg?v=639295831647900000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-sin-gas-san-luis-botella-3l-20571520/p"
+    },
+    {
+      "codigo": "PV-100514067",
+      "nombre": "Agua sin Gas BELL'S Bidón 7L",
+      "categoria": "Bebidas",
+      "precio": "4.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36771079/20283258.jpg?v=639295831377000000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-sin-gas-bells-bidon-7l-20283258/p"
+    },
+    {
+      "codigo": "PV-5745",
+      "nombre": "Agua Mineral SAN MATEO Sin Gas Botella 2.5L",
+      "categoria": "Bebidas",
+      "precio": "3.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36302699/968063.jpg?v=639264187441070000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-mineral-san-mateo-sin-gas-botella-25l-968063/p"
+    },
+    {
+      "codigo": "PV-5549",
+      "nombre": "Gaseosa SPRITE Lima Limón Botella 3L",
+      "categoria": "Bebidas",
+      "precio": "5.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303700/118819.jpg?v=639264191737630000",
+      "fuente_url": "https://www.plazavea.com.pe/gaseosa-sprite-lima-limon-botella-3l-118819/p"
+    },
+    {
+      "codigo": "PV-5148",
+      "nombre": "Gaseosa COCA COLA Sabor Original Botella 3L",
+      "categoria": "Bebidas",
+      "precio": "12.49",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303687/21130.jpg?v=639264191649930000",
+      "fuente_url": "https://www.plazavea.com.pe/gaseosa-coca-cola-sabor-original-botella-3l-21130/p"
+    },
+    {
+      "codigo": "PV-4993",
+      "nombre": "Agua Mineral SAN MATEO Con Gas Botella 1.5L",
+      "categoria": "Bebidas",
+      "precio": "2.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/16380953/20077910.jpg?v=637970147762870000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-mineral-san-mateo-con-gas-botella-1-5l/p"
+    },
+    {
+      "codigo": "PV-4845",
+      "nombre": "Bebida FRUGOS DEL VALLE Durazno Caja 235ml Six Pack",
+      "categoria": "Bebidas",
+      "precio": "7.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34727073/128336.jpg?v=639150822575000000",
+      "fuente_url": "https://www.plazavea.com.pe/nectar-frugos-durazno-caja-235ml-paquete-6un/p"
+    },
+    {
+      "codigo": "PV-101952061",
+      "nombre": "Agua sin Gas SAN LUIS Botella 3L Paquete 6un",
+      "categoria": "Bebidas",
+      "precio": "16.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36771135/20571521.jpg?v=639295831621800000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-sin-gas-san-luis-botella-3l-paquete-6un-20571521/p"
+    },
+    {
+      "codigo": "PV-101934081",
+      "nombre": "Agua con Gas CIELO Gasificada Sabor a Naranja Botella 600ml",
+      "categoria": "Bebidas",
+      "precio": "1.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303444/20571239.jpg?v=639264190616300000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-con-gas-cielo-gasificada-sabor-a-naranja-botella-600ml-20571239/p"
+    },
+    {
+      "codigo": "PV-101201058",
+      "nombre": "Bebida FRUGOS Sabor a Naranja Caja 1.45L",
+      "categoria": "Bebidas",
+      "precio": "4.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30572236/20466745.jpg?v=638746848717370000",
+      "fuente_url": "https://www.plazavea.com.pe/bebida-frugos-sabor-a-naranja-caja-1-45l/p"
+    },
+    {
+      "codigo": "PV-101201042",
+      "nombre": "Bebida FRUGOS Sabor a Durazno Caja 1.45L",
+      "categoria": "Bebidas",
+      "precio": "4.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30572234/20466738.jpg?v=638746848586900000",
+      "fuente_url": "https://www.plazavea.com.pe/bebida-frugos-sabor-a-durazno-caja-1-45l/p"
+    },
+    {
+      "codigo": "PV-101125560",
+      "nombre": "Bebida FRUGOS Sabor a Naranja Caja 970ml",
+      "categoria": "Bebidas",
+      "precio": "3.10",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30631144/20463258.jpg?v=638758088089600000",
+      "fuente_url": "https://www.plazavea.com.pe/bebida-frugos-sabor-a-naranja-caja-970ml/p"
+    },
+    {
+      "codigo": "PV-101115739",
+      "nombre": "Bebida de Durazno FRUGOS Caja 970ml",
+      "categoria": "Bebidas",
+      "precio": "3.10",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/29518803/20426983.jpg?v=638623093759330000",
+      "fuente_url": "https://www.plazavea.com.pe/bebida-de-durazno-frugos-caja-970ml/p"
+    },
+    {
+      "codigo": "PV-101066576",
+      "nombre": "Bebida de Naranja GLORIA Caja 1.5L",
+      "categoria": "Bebidas",
+      "precio": "5.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36176954/20328808.jpg?v=639253631302070000",
+      "fuente_url": "https://www.plazavea.com.pe/bebida-de-naranja-gloria-caja-15l-20328808/p"
+    },
+    {
+      "codigo": "PV-100125864",
+      "nombre": "Agua sin Gas CIELO Botella 2.5L Paquete 6un",
+      "categoria": "Bebidas",
+      "precio": "14.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303021/20237588.jpg?v=639264188779430000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-sin-gas-cielo-botella-25l-paquete-6un-20237588/p"
+    },
+    {
+      "codigo": "PV-83205",
+      "nombre": "Agua BELL'S AGUA Caja 20L",
+      "categoria": "Bebidas",
+      "precio": "18.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36771048/20192727.jpg?v=639295831270500000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-bells-agua-caja-20l-20192727/p"
+    },
+    {
+      "codigo": "PV-41719",
+      "nombre": "Agua sin Gas SAN CARLOS Botella 3L",
+      "categoria": "Bebidas",
+      "precio": "2.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36771007/20119837.jpg?v=639295831154300000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-sin-gas-san-carlos-botella-3l-20119837/p"
+    },
+    {
+      "codigo": "PV-27049",
+      "nombre": "Agua de Mesa BELL'S Sin Gas Botella 2.5L",
+      "categoria": "Bebidas",
+      "precio": "1.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36771022/20134746.jpg?v=639295831198530000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-de-mesa-bells-sin-gas-botella-25l-20134746/p"
+    },
+    {
+      "codigo": "PV-22759",
+      "nombre": "Gaseosa COCA COLA sin Azúcar Botella 2.25L",
+      "categoria": "Bebidas",
+      "precio": "8.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36302832/20116220.jpg?v=639264187977130000",
+      "fuente_url": "https://www.plazavea.com.pe/gaseosa-coca-cola-sin-azucar-botella-225l-20116220/p"
+    },
+    {
+      "codigo": "PV-22608",
+      "nombre": "Gaseosa INCA KOLA sin Azúcar Botella 2.25L",
+      "categoria": "Bebidas",
+      "precio": "8.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36302833/20116221.jpg?v=639264187980230000",
+      "fuente_url": "https://www.plazavea.com.pe/gaseosa-inca-kola-sin-azucar-botella-225l-20116221/p"
+    },
+    {
+      "codigo": "PV-5630",
+      "nombre": "Gaseosa COCA COLA sin Azúcar 2Pack Botella 1.5L",
+      "categoria": "Bebidas",
+      "precio": "12.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303706/985158.jpg?v=639264191753770000",
+      "fuente_url": "https://www.plazavea.com.pe/gaseosa-coca-cola-sin-azucar-2pack-botella-15l-985158/p"
+    },
+    {
+      "codigo": "PV-5566",
+      "nombre": "Agua de Mesa SAN LUIS Con Gas Paquete 6un Botella 625ml",
+      "categoria": "Bebidas",
+      "precio": "7.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36301613/131527.jpg?v=639264149323470000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-de-mesa-san-luis-con-gas-paquete-6un-botella-625ml-131527/p"
+    },
+    {
+      "codigo": "PV-5411",
+      "nombre": "Gaseosa FANTA KOLA INGLESA Botella 3L",
+      "categoria": "Bebidas",
+      "precio": "5.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36348559/20057689.jpg?v=639269198361900000",
+      "fuente_url": "https://www.plazavea.com.pe/gaseosa-fanta-kola-inglesa-botella-3l-20057689/p"
+    },
+    {
+      "codigo": "PV-5367",
+      "nombre": "Gaseosa INCA KOLA Sabor Original Botella 3L",
+      "categoria": "Bebidas",
+      "precio": "12.49",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303684/21186.jpg?v=639264191626770000",
+      "fuente_url": "https://www.plazavea.com.pe/gaseosa-inca-kola-sabor-original-botella-3l-21186/p"
+    },
+    {
+      "codigo": "PV-5151",
+      "nombre": "Gaseosa FANTA Naranja Botella 3L",
+      "categoria": "Bebidas",
+      "precio": "5.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36348560/29856.jpg?v=639269198365330000",
+      "fuente_url": "https://www.plazavea.com.pe/gaseosa-fanta-naranja-botella-3l-29856/p"
+    },
+    {
+      "codigo": "PV-131",
+      "nombre": "Agua de Mesa CIELO Sin Gas Botella 2.5L",
+      "categoria": "Bebidas",
+      "precio": "2.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303612/1046239002.jpg?v=639264191279200000",
+      "fuente_url": "https://www.plazavea.com.pe/agua-de-mesa-cielo-sin-gas-botella-25l-1046239002/p"
+    },
+    {
+      "codigo": "PV-101001962",
+      "nombre": "Leche UHT GLORIA Zero Lacto Caja 946ml",
+      "categoria": "Lácteos",
+      "precio": "5.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35081607/20402656.jpg?v=639177613333400000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-uht-gloria-zero-lacto-caja-946ml-20402656/p"
+    },
+    {
+      "codigo": "PV-100682930",
+      "nombre": "Huevos Pardos BELL'S Bandeja 30un",
+      "categoria": "Lácteos",
+      "precio": "16.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35642214/20353008.jpg?v=639219879539330000",
+      "fuente_url": "https://www.plazavea.com.pe/huevos-pardos-bells-bandeja-30un-20353008/p"
+    },
+    {
+      "codigo": "PV-100383483",
+      "nombre": "Mantequilla GLORIA Pote 390g",
+      "categoria": "Lácteos",
+      "precio": "17.60",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34360390/20258249.jpg?v=639125047303500000",
+      "fuente_url": "https://www.plazavea.com.pe/mantequilla-gloria-pote-390g/p"
+    },
+    {
+      "codigo": "PV-3649",
+      "nombre": "Leche Entera UHT GLORIA Caja 946ml",
+      "categoria": "Lácteos",
+      "precio": "5.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35081437/358217.jpg?v=639177600896330000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-gloria-entera-uhtcon-vitamina-a-cy-d-caja-1l/p"
+    },
+    {
+      "codigo": "PV-101021454",
+      "nombre": "Leche UHT GLORIA Zero Lacto Caja 946ml Paquete 3un",
+      "categoria": "Lácteos",
+      "precio": "14.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35081609/20402671.jpg?v=639177613370900000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-uht-gloria-zero-lacto-caja-946ml-paquete-3un-20402671/p"
+    },
+    {
+      "codigo": "PV-100909745",
+      "nombre": "Leche sin Lactosa UHT LAIVE Caja 946ml Paquete 4un",
+      "categoria": "Lácteos",
+      "precio": "20.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35081550/20393022.jpg?v=639177603985400000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-sin-lactosa-uht-laive-caja-946ml-paquete-4un-20393022/p"
+    },
+    {
+      "codigo": "PV-100504823",
+      "nombre": "Yogurt GLORIA Battimix Vainilla con Arroz Crujiente Bañado en Chocolate Vaso 146g",
+      "categoria": "Lácteos",
+      "precio": "3.10",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36336928/20295425.jpg?v=639268160089830000",
+      "fuente_url": "https://www.plazavea.com.pe/yogurt-gloria-battimix-vainilla-con-arroz-crujiente-banado-en-chocolate-vaso-146g-20295425/p"
+    },
+    {
+      "codigo": "PV-99930528",
+      "nombre": "Leche Entera UHT GLORIA Bolsa 800ml Paquete 3un",
+      "categoria": "Lácteos",
+      "precio": "13.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35081461/20198435.jpg?v=639177601604100000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-entera-uht-gloria-bolsa-800ml-paquete-3un-20198435/p"
+    },
+    {
+      "codigo": "PV-52790",
+      "nombre": "Yogurt Griego VAKIMU Original Pote 960g",
+      "categoria": "Lácteos",
+      "precio": "12.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35909058/20175797.jpg?v=639232868827100000",
+      "fuente_url": "https://www.plazavea.com.pe/yogurt-griego-vakimu-original-pote-960g-20175797/p"
+    },
+    {
+      "codigo": "PV-42055",
+      "nombre": "Huevos Pardos LA CALERA Paquete 30un",
+      "categoria": "Lácteos",
+      "precio": "18.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35462966/20138032.jpg?v=639207698534400000",
+      "fuente_url": "https://www.plazavea.com.pe/huevos-pardos-la-calera-paquete-30un-20138032/p"
+    },
+    {
+      "codigo": "PV-3411",
+      "nombre": "Leche Entera UHT GLORIA Caja 946ml Paquete 3un",
+      "categoria": "Lácteos",
+      "precio": "15.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35081441/929548.jpg?v=639177601042600000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-uht-gloria-entera-pack-3un-x-1l/p"
+    },
+    {
+      "codigo": "PV-101779964",
+      "nombre": "Yogurt Batido GLORIA Griego Sabor Natural Bolsa 800g",
+      "categoria": "Lácteos",
+      "precio": "6.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36336940/20564862.jpg?v=639268160169530000",
+      "fuente_url": "https://www.plazavea.com.pe/yogurt-batido-gloria-griego-sabor-natural-bolsa-800g-20564862/p"
+    },
+    {
+      "codigo": "PV-101033188",
+      "nombre": "Leche sin Lactosa LAIVE Sabor a Chocolate Caja 180ml Paquete 6un",
+      "categoria": "Lácteos",
+      "precio": "8.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35081619/20422347.jpg?v=639177613499830000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-sin-lactosa-laive-sabor-a-chocolate-caja-180ml-paquete-6un-20422347/p"
+    },
+    {
+      "codigo": "PV-100989969",
+      "nombre": "Leche sin Lactosa LAIVE Botella 390g Paquete 6un",
+      "categoria": "Lácteos",
+      "precio": "21.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36732935/20416417.jpg?v=639293408306600000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-sin-lactosa-laive-botella-390g-paquete-6un-20416417/p"
+    },
+    {
+      "codigo": "PV-100909749",
+      "nombre": "Mantequilla con Sal GLORIA Paquete 180g",
+      "categoria": "Lácteos",
+      "precio": "9.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34362459/20393016.jpg?v=639125060950970000",
+      "fuente_url": "https://www.plazavea.com.pe/mantequilla-con-sal-gloria-paquete-180g/p"
+    },
+    {
+      "codigo": "PV-100810346",
+      "nombre": "Leche Light sin Lactosa LAIVE Botella 390g Paquete 6un",
+      "categoria": "Lácteos",
+      "precio": "21.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36732932/20358057.jpg?v=639293408296800000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-light-sin-lactosa-laive-botella-390g-paquete-6un-20358057/p"
+    },
+    {
+      "codigo": "PV-100530027",
+      "nombre": "Yogurt Parcialmente Descremado GLORIA Fresa Galonera 1.6Kg",
+      "categoria": "Lácteos",
+      "precio": "8.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36749756/20326315.jpg?v=639294100668630000",
+      "fuente_url": "https://www.plazavea.com.pe/yogurt-parcialmente-descremado-gloria-fresa-galonera-16kg-20326315/p"
+    },
+    {
+      "codigo": "PV-100530026",
+      "nombre": "Yogurt Parcialmente Descremado GLORIA Vainilla Galonera 1.6Kg",
+      "categoria": "Lácteos",
+      "precio": "8.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36749757/20326303.jpg?v=639294100672400000",
+      "fuente_url": "https://www.plazavea.com.pe/yogurt-parcialmente-descremado-gloria-vainilla-galonera-16kg-20326303/p"
+    },
+    {
+      "codigo": "PV-100469085",
+      "nombre": "Mezcla Láctea IDEAL Cremosita Lata 390g Paquete 6un",
+      "categoria": "Lácteos",
+      "precio": "21.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35081489/20282485.jpg?v=639177602476630000",
+      "fuente_url": "https://www.plazavea.com.pe/mezcla-lactea-ideal-cremosita-lata-390g-paquete-6un-20282485/p"
+    },
+    {
+      "codigo": "PV-100410267",
+      "nombre": "Mantequilla con Sal LAIVE Barra 180g",
+      "categoria": "Lácteos",
+      "precio": "8.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/16382367/20280659.jpg?v=639135122404870000",
+      "fuente_url": "https://www.plazavea.com.pe/mantequilla-con-sal-laive-barra-180g/p"
+    },
+    {
+      "codigo": "PV-100114614",
+      "nombre": "Mezcla Láctea sin Lactosa LAIVE Caja 480g Paquete 6un",
+      "categoria": "Lácteos",
+      "precio": "21.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35081473/20236481.jpg?v=639177601920830000",
+      "fuente_url": "https://www.plazavea.com.pe/mezcla-lactea-sin-lactosa-laive-caja-480g-paquete-6un-20236481/p"
+    },
+    {
+      "codigo": "PV-99930526",
+      "nombre": "Leche Entera UHT GLORIA Bolsa 800ml",
+      "categoria": "Lácteos",
+      "precio": "5.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35081458/20198432.jpg?v=639177601541630000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-entera-uht-gloria-bolsa-800ml-20198432/p"
+    },
+    {
+      "codigo": "PV-3847",
+      "nombre": "Leche Light UHT GLORIA Caja 946ml Paquete 3un",
+      "categoria": "Lácteos",
+      "precio": "14.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35081436/919289.jpg?v=639177600876530000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-uht-gloria-light-pack-3un-x-1l/p"
+    },
+    {
+      "codigo": "PV-3837",
+      "nombre": "Leche UHT LAIVE Bolsa 800ml",
+      "categoria": "Lácteos",
+      "precio": "4.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36795187/990763.jpg?v=639299267957000000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-uht-laive-bolsa-800ml-990763/p"
+    },
+    {
+      "codigo": "PV-102355646",
+      "nombre": "Mezcla Láctea BONLE Crecimiento Caja 480g Paquete 6un",
+      "categoria": "Lácteos",
+      "precio": "20.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36425550/20711744.jpg?v=639276125273100000",
+      "fuente_url": "https://www.plazavea.com.pe/mezcla-lactea-bonle-crecimiento-caja-480g-paquete-6un-20711744/p"
+    },
+    {
+      "codigo": "PV-101952062",
+      "nombre": "Leche Entera UHT MILKITO Bolsa 800ml",
+      "categoria": "Lácteos",
+      "precio": "4.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35081687/20571494.jpg?v=639177614302000000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-entera-uht-milkito-bolsa-800ml-20571494/p"
+    },
+    {
+      "codigo": "PV-101935499",
+      "nombre": "Yogurt Bebible VAKIMU +Pro Frambuesa Botella 350g",
+      "categoria": "Lácteos",
+      "precio": "7.30",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35909079/20570775.jpg?v=639232868940700000",
+      "fuente_url": "https://www.plazavea.com.pe/yogurt-bebible-vakimu--pro-frambuesa-botella-350g-20570775/p"
+    },
+    {
+      "codigo": "PV-101624847",
+      "nombre": "Leche UHT GLORIA Niños Sabor a Chocolate Caja 180ml Paquete 6un",
+      "categoria": "Lácteos",
+      "precio": "10.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35081670/20561336.jpg?v=639177614091730000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-uht-gloria-ninos-sabor-a-chocolate-caja-180ml-paquete-6un-20561336/p"
+    },
+    {
+      "codigo": "PV-101560265",
+      "nombre": "Leche UHT GLORIA Zero Lacto Bolsa 800ml Paquete 3un",
+      "categoria": "Lácteos",
+      "precio": "13.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36336935/20506325.jpg?v=639268160121930000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-uht-gloria-zero-lacto-bolsa-800ml-paquete-3un-20506325/p"
+    },
+    {
+      "codigo": "PV-101560229",
+      "nombre": "Yogurt Griego GLORIA Batido Frutos Rojos Bolsa 800g",
+      "categoria": "Lácteos",
+      "precio": "6.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36336934/20505692.jpg?v=639268160119430000",
+      "fuente_url": "https://www.plazavea.com.pe/yogurt-griego-gloria-batido-frutos-rojos-bolsa-800g-20505692/p"
+    },
+    {
+      "codigo": "PV-101508814",
+      "nombre": "Mantequilla con Sal LAIVE Pote 350g",
+      "categoria": "Lácteos",
+      "precio": "16.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34367597/20504521.jpg?v=639135126245300000",
+      "fuente_url": "https://www.plazavea.com.pe/mantequilla-con-sal-laive-pote-350g/p"
+    },
+    {
+      "codigo": "PV-101400095",
+      "nombre": "Bebida de Almendras LAIVE Vio Bolsa 800ml",
+      "categoria": "Lácteos",
+      "precio": "6.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35081638/20500754.jpg?v=639177613751800000",
+      "fuente_url": "https://www.plazavea.com.pe/bebida-de-almendras-laive-vio-bolsa-800ml-20500754/p"
+    },
+    {
+      "codigo": "PV-101021504",
+      "nombre": "Yogurt Bebible VAKIMU +Pro Vainilla Botella 350g",
+      "categoria": "Lácteos",
+      "precio": "7.30",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35909075/20408016.jpg?v=639232868918600000",
+      "fuente_url": "https://www.plazavea.com.pe/yogurt-bebible-vakimu--pro-vainilla-botella-350g-20408016/p"
+    },
+    {
+      "codigo": "PV-100990997",
+      "nombre": "Huevos Pardos ARTISAN Bandeja 15un",
+      "categoria": "Lácteos",
+      "precio": "12.60",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34361430/20329089.jpg?v=639125053975930000",
+      "fuente_url": "https://www.plazavea.com.pe/huevos-pardos-artisan-bandeja-15un/p"
+    },
+    {
+      "codigo": "PV-100989966",
+      "nombre": "Huevos Pardos LA CALERA Bandeja 15un",
+      "categoria": "Lácteos",
+      "precio": "9.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35463031/20416571.jpg?v=639207698765170000",
+      "fuente_url": "https://www.plazavea.com.pe/huevos-pardos-la-calera-bandeja-15un-20416571/p"
+    },
+    {
+      "codigo": "PV-101066682",
+      "nombre": "Jabón de Lavar BOLÍVAR Cuidado Total Bolsa 380g",
+      "categoria": "Limpieza",
+      "precio": "5.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36301406/20425170.jpg?v=639264148500500000",
+      "fuente_url": "https://www.plazavea.com.pe/jabon-de-lavar-bolivar-cuidado-total-bolsa-380g-20425170/p"
+    },
+    {
+      "codigo": "PV-52583",
+      "nombre": "Papel Higiénico ELITE Clásico Doble Hoja Paquete 40un",
+      "categoria": "Limpieza",
+      "precio": "16.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35924114/20182465.jpg?v=639233010603500000",
+      "fuente_url": "https://www.plazavea.com.pe/papel-higienico-elite-clasico-doble-hoja-paquete-40un-20182465/p"
+    },
+    {
+      "codigo": "PV-20001",
+      "nombre": "Papel Higiénico SUAVE Resistemax Doble Hoja Paquete 40un",
+      "categoria": "Limpieza",
+      "precio": "16.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34332738/20112491.jpg?v=639124914032900000",
+      "fuente_url": "https://www.plazavea.com.pe/papel-higienico-suave-resistemax-doble-hoja-paquete-40un/p"
+    },
+    {
+      "codigo": "PV-101358738",
+      "nombre": "Detergente en Polvo MARSELLA Lavanda y Rosas Bolsa 4Kg",
+      "categoria": "Limpieza",
+      "precio": "30.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303268/20472171.jpg?v=639264189905470000",
+      "fuente_url": "https://www.plazavea.com.pe/detergente-en-polvo-marsella-lavanda-y-rosas-bolsa-4kg-20472171/p"
+    },
+    {
+      "codigo": "PV-101143375",
+      "nombre": "Lejía CLOROX Tradicional Botella 4kg",
+      "categoria": "Limpieza",
+      "precio": "10.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/29681112/20462965.jpg?v=639299458941300000",
+      "fuente_url": "https://www.plazavea.com.pe/lejia-clorox-tradicional-botella-4kg/p"
+    },
+    {
+      "codigo": "PV-100091876",
+      "nombre": "Lavavajillas SAPOLIO Limón Pote 800g",
+      "categoria": "Limpieza",
+      "precio": "5.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34359383/20235704.jpg?v=639125040353830000",
+      "fuente_url": "https://www.plazavea.com.pe/lavavajillas-sapolio-limon-pote-800g/p"
+    },
+    {
+      "codigo": "PV-102436947",
+      "nombre": "Lejía SAPOLIO Original Botella 4.5Kg",
+      "categoria": "Limpieza",
+      "precio": "10.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36727082/20716409.jpg?v=639293246814700000",
+      "fuente_url": "https://www.plazavea.com.pe/lejia-sapolio-original-botella-45kg-20716409/p"
+    },
+    {
+      "codigo": "PV-101358737",
+      "nombre": "Detergente en Polvo MARSELLA Lavanda y Rosas Bolsa 2Kg",
+      "categoria": "Limpieza",
+      "precio": "17.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303284/20472177.jpg?v=639264189989900000",
+      "fuente_url": "https://www.plazavea.com.pe/detergente-en-polvo-marsella-lavanda-y-rosas-bolsa-2kg-20472177/p"
+    },
+    {
+      "codigo": "PV-101143975",
+      "nombre": "Papel Toalla NOVA Clásica Gigante Doble Hoja Paquete 1un",
+      "categoria": "Limpieza",
+      "precio": "7.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30327579/20464156.jpg?v=638701921285600000",
+      "fuente_url": "https://www.plazavea.com.pe/papel-toalla-nova-clasica-gigante-doble-hoja-paquete-1un/p"
+    },
+    {
+      "codigo": "PV-101066681",
+      "nombre": "Jabón BOLIVAR Cuidado Bebés Bolsa 380g PV",
+      "categoria": "Limpieza",
+      "precio": "5.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36301452/20425169.jpg?v=639264148676000000",
+      "fuente_url": "https://www.plazavea.com.pe/jabon-bolivar-cuidado-bebes-bolsa-380g-pv-20425169/p"
+    },
+    {
+      "codigo": "PV-100927160",
+      "nombre": "Papel Toalla BOREAL Megarollo Paquete 6un",
+      "categoria": "Limpieza",
+      "precio": "12.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/28999045/20393444.jpg?v=638497468019070000",
+      "fuente_url": "https://www.plazavea.com.pe/papel-toalla-boreal-megarollo-paquete-6un/p"
+    },
+    {
+      "codigo": "PV-100927159",
+      "nombre": "Papel Toalla BOREAL Megarollo Paquete 2un",
+      "categoria": "Limpieza",
+      "precio": "4.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/29040197/20393450.jpg?v=638508642652000000",
+      "fuente_url": "https://www.plazavea.com.pe/papel-toalla-boreal-megarollo-paquete-2un/p"
+    },
+    {
+      "codigo": "PV-100917232",
+      "nombre": "Papel Toalla NOVA Ultra Absorbente Paquete 6un",
+      "categoria": "Limpieza",
+      "precio": "12.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34827092/20393578.jpg?v=639162054593330000",
+      "fuente_url": "https://www.plazavea.com.pe/papel-toalla-nova-ultra-absorbente-paquete-6un/p"
+    },
+    {
+      "codigo": "PV-100530074",
+      "nombre": "Papel Toalla PARACAS Premium Rollazo Paquete 4un",
+      "categoria": "Limpieza",
+      "precio": "9.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30427522/20326417.jpg?v=638730911663170000",
+      "fuente_url": "https://www.plazavea.com.pe/papel-toalla-paracas-premium-rollazo-paquete-4un/p"
+    },
+    {
+      "codigo": "PV-100099432",
+      "nombre": "Suavizante SUAVITEL Fresca Primavera 2.3L",
+      "categoria": "Limpieza",
+      "precio": "19.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30714574/20236007.jpg?v=638766226875400000",
+      "fuente_url": "https://www.plazavea.com.pe/suavizante-suavitel-fresca-primavera-2-3l/p"
+    },
+    {
+      "codigo": "PV-100091875",
+      "nombre": "Lavavajillas SAPOLIO Manzana Pote 800g",
+      "categoria": "Limpieza",
+      "precio": "5.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34359380/20235703.jpg?v=639125040338930000",
+      "fuente_url": "https://www.plazavea.com.pe/lavavajillas-sapolio-manzana-pote-800g/p"
+    },
+    {
+      "codigo": "PV-100077841",
+      "nombre": "Bolsa para Basura 15L x10un BOREAL Color Blanco",
+      "categoria": "Limpieza",
+      "precio": "2.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36302958/20210176.jpg?v=639264188487130000",
+      "fuente_url": "https://www.plazavea.com.pe/bolsa-para-basura-15l-x10un-boreal-color-blanco-20210176/p"
+    },
+    {
+      "codigo": "PV-50051",
+      "nombre": "Papel Higiénico HIGIENOL Doble Hoja 40mts Paquete 24un",
+      "categoria": "Limpieza",
+      "precio": "25.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35132022/20179417.jpg?v=639180889549330000",
+      "fuente_url": "https://www.plazavea.com.pe/papel-higienico-higienol-doble-hoja-paquete-24un/p"
+    },
+    {
+      "codigo": "PV-49043",
+      "nombre": "Lavavajilla Líquido SAPOLIO Lima Limón Botella 1.25L",
+      "categoria": "Limpieza",
+      "precio": "11.10",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/15842535/20172040.jpg?v=637962340430600000",
+      "fuente_url": "https://www.plazavea.com.pe/lavavajilla-liquido-sapolio-limon-botella-1-25l/p"
+    },
+    {
+      "codigo": "PV-25463",
+      "nombre": "Detergente en Polvo SAPOLIO Bebé Bolsa 2Kg",
+      "categoria": "Limpieza",
+      "precio": "14.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36302786/20102646.jpg?v=639264187792570000",
+      "fuente_url": "https://www.plazavea.com.pe/detergente-en-polvo-sapolio-bebe-bolsa-2kg-20102646/p"
+    },
+    {
+      "codigo": "PV-14570",
+      "nombre": "Lavavajilla Líquido SAPOLIO Manzana Frasco 1250ml",
+      "categoria": "Limpieza",
+      "precio": "11.10",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34330481/20106124.jpg?v=639124898341830000",
+      "fuente_url": "https://www.plazavea.com.pe/lavavajilla-liquido-sapolio-manzana-frasco-1250ml/p"
+    },
+    {
+      "codigo": "PV-14569",
+      "nombre": "Lavavajilla líquido SAPOLIO Limón Botella 1250ml",
+      "categoria": "Limpieza",
+      "precio": "11.10",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34330479/20106123.jpg?v=639124898326800000",
+      "fuente_url": "https://www.plazavea.com.pe/lavavajilla-liquido-sapolio-limon-botella-1250ml/p"
+    },
+    {
+      "codigo": "PV-11849",
+      "nombre": "Servilletas de Papel ELITE Ultra Suave Dobladas en 4 Paquete 100un",
+      "categoria": "Limpieza",
+      "precio": "4.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35409257/102487.jpg?v=639202648936630000",
+      "fuente_url": "https://www.plazavea.com.pe/servilletas-de-papel-elite-ultra-suave-dobladas-en-4-paquete-100un-102487/p"
+    },
+    {
+      "codigo": "PV-11292",
+      "nombre": "Servilletas de Papel ELITE Práctica Dobladas en 2 Paquete 100un",
+      "categoria": "Limpieza",
+      "precio": "3.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35409255/4492.jpg?v=639202648926800000",
+      "fuente_url": "https://www.plazavea.com.pe/servilletas-de-papel-elite-practica-dobladas-en-2-paquete-100un-4492/p"
+    },
+    {
+      "codigo": "PV-102008717",
+      "nombre": "Papel Toalla ELITE XL Paquete 3un",
+      "categoria": "Limpieza",
+      "precio": "10.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34479545/20629112.jpg?v=639219916766570000",
+      "fuente_url": "https://www.plazavea.com.pe/papel-toalla-elite-xl-paquete-3un-20629112/p"
+    },
+    {
+      "codigo": "PV-101986648",
+      "nombre": "Pack Suavizante SUAVITEL Fresca Primavera 2.3L x 2un",
+      "categoria": "Limpieza",
+      "precio": "30.60",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34256395/K0000015211.jpg?v=639114592817370000",
+      "fuente_url": "https://www.plazavea.com.pe/pack-suavizante-suavitel-fresca-primavera-2-3l-paquete-2un/p"
+    },
+    {
+      "codigo": "PV-101981302",
+      "nombre": "Papel Higiénico SUAVE RindeMax Doble Hoja Paquete 16un",
+      "categoria": "Limpieza",
+      "precio": "21.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34678027/20571678.jpg?v=639147367306530000",
+      "fuente_url": "https://www.plazavea.com.pe/papel-higienico-suave-rindemax-doble-hoja-paquete-16un-20571678/p"
+    },
+    {
+      "codigo": "PV-101722001",
+      "nombre": "Detergente en Polvo MARSELLA Brisas del Norte Bolsa 4Kg",
+      "categoria": "Limpieza",
+      "precio": "31.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36303575/20565753.jpg?v=639264191081870000",
+      "fuente_url": "https://www.plazavea.com.pe/detergente-en-polvo-marsella-brisas-del-norte-bolsa-4kg-20565753/p"
+    },
+    {
+      "codigo": "PV-101721999",
+      "nombre": "Suavizante BOLÍVAR Floral Doypack 2.3L",
+      "categoria": "Limpieza",
+      "precio": "14.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34371076/20565749.jpg?v=639125112658600000",
+      "fuente_url": "https://www.plazavea.com.pe/suavizante-bolivar-floral-doypack-2-3l/p"
+    },
+    {
+      "codigo": "PV-101656488",
+      "nombre": "Lavavajilla Líquido BOREAL Limón Doypack 500ml",
+      "categoria": "Limpieza",
+      "precio": "3.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/32363946/20503664.jpg?v=638944877442000000",
+      "fuente_url": "https://www.plazavea.com.pe/lavavajilla-liquido-boreal-limon-doypack-500ml/p"
+    },
+    {
+      "codigo": "PV-79946",
+      "nombre": "Pasta Dental COLGATE Triple Acción Pack 3x100ml - Protección Anticaries",
+      "categoria": "Cuidado personal",
+      "precio": "18.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30284875/20192308.jpg?v=638688435732100000",
+      "fuente_url": "https://www.plazavea.com.pe/crema-dental-colgate-triple-accion-tubo-100ml-caja-3un/p"
+    },
+    {
+      "codigo": "PV-100426027",
+      "nombre": "Jabón de Tocador DOVE Original 90g Paquete 3un",
+      "categoria": "Cuidado personal",
+      "precio": "9.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/29522461/20281722.jpg?v=638624161977170000",
+      "fuente_url": "https://www.plazavea.com.pe/jabon-de-tocador-dove-original-90g-paquete-3un/p"
+    },
+    {
+      "codigo": "PV-99964378",
+      "nombre": "Pasta Dental AQUAFRESH Triple Protección - Paquete 3 un x Tubo 100ml",
+      "categoria": "Cuidado personal",
+      "precio": "13.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/16381923/20206281.jpg?v=637970156666770000",
+      "fuente_url": "https://www.plazavea.com.pe/pasta-dental-aquafresh-triple-proteccionpaquete-3-un-x-tubo-100ml/p"
+    },
+    {
+      "codigo": "PV-8385",
+      "nombre": "Jabón Líquido BALLERINA Avena Doypack 750ml",
+      "categoria": "Cuidado personal",
+      "precio": "10.49",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/2458103/20064794.jpg?v=637680198880300000",
+      "fuente_url": "https://www.plazavea.com.pe/jabon-liquido-ballerina-natural-avena-doypack-1000ml/p"
+    },
+    {
+      "codigo": "PV-6966",
+      "nombre": "Protectores Diarios NOSOTRAS Normal Paquete 150un",
+      "categoria": "Cuidado personal",
+      "precio": "15.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35462987/20062636.jpg?v=639207698625270000",
+      "fuente_url": "https://www.plazavea.com.pe/protectores-diarios-nosotras-normal-paquete-150un-20062636/p"
+    },
+    {
+      "codigo": "PV-101996164",
+      "nombre": "Pack Toallas Higiénicas NOSOTRAS Buenas Noches Nocturna Natural Paquete 30un x 2un",
+      "categoria": "Cuidado personal",
+      "precio": "27.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34269940/K0000015292.jpg?v=639118762860930000",
+      "fuente_url": "https://www.plazavea.com.pe/pack-toallas-higienicas-nosotras-buenas-noches-nocturna-natural-paquete-30un-x-2un-1/p"
+    },
+    {
+      "codigo": "PV-101400076",
+      "nombre": "Toallas Higiénicas NOSOTRAS Natural Alas Gel Paquete 48un",
+      "categoria": "Cuidado personal",
+      "precio": "12.09",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34366174/20497901.jpg?v=639125084582900000",
+      "fuente_url": "https://www.plazavea.com.pe/toallas-higienicas-nosotras-natural-alas-gel-paquete-48un/p"
+    },
+    {
+      "codigo": "PV-100793169",
+      "nombre": "Toallas Higiénicas NOSOTRAS Buenas Noches Nocturna Natural Paquete 30un",
+      "categoria": "Cuidado personal",
+      "precio": "14.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34361903/20357191.jpg?v=639125056733000000",
+      "fuente_url": "https://www.plazavea.com.pe/toallas-higienicas-nosotras-buenas-noches-nocturna-natural-paquete-30un/p"
+    },
+    {
+      "codigo": "PV-100425917",
+      "nombre": "Jabón DOVE Karité y Vainilla Barra 90g Paquete 3un",
+      "categoria": "Cuidado personal",
+      "precio": "9.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/29522456/20281203.jpg?v=638624161887030000",
+      "fuente_url": "https://www.plazavea.com.pe/jabon-dove-karite-y-vainilla-barra-90g-paquete-3un/p"
+    },
+    {
+      "codigo": "PV-31135",
+      "nombre": "Toalla Higiénica LADYSOFT Normal Paquete 60un",
+      "categoria": "Cuidado personal",
+      "precio": "11.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36726975/20148409.jpg?v=639293246387300000",
+      "fuente_url": "https://www.plazavea.com.pe/toalla-higienica-ladysoft-normal-paquete-60un-20148409/p"
+    },
+    {
+      "codigo": "PV-30810",
+      "nombre": "Jabón de Tocador DOVE Blanco Barra 90g Paquete 6un",
+      "categoria": "Cuidado personal",
+      "precio": "17.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/29522389/20146113.jpg?v=638624160700770000",
+      "fuente_url": "https://www.plazavea.com.pe/jabon-dove-blanco-90g-paquete-6un/p"
+    },
+    {
+      "codigo": "PV-25031",
+      "nombre": "Pasta Dental Blanqueadora Colgate Luminous White 2x75ml",
+      "categoria": "Cuidado personal",
+      "precio": "18.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30714512/20110220.jpg?v=638766226340370000",
+      "fuente_url": "https://www.plazavea.com.pe/crema-dental-colgate-luminous-white-paquete-2un-tubo-75ml/p"
+    },
+    {
+      "codigo": "PV-23494",
+      "nombre": "Jabón de Tocador DOVE Leche de Coco Barra 90g Paquete 3un",
+      "categoria": "Cuidado personal",
+      "precio": "9.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/29522350/20127901.jpg?v=638624160154700000",
+      "fuente_url": "https://www.plazavea.com.pe/jabon-de-tocador-dove-leche-de-coco-bolsa-90g-paquete-3un/p"
+    },
+    {
+      "codigo": "PV-23140",
+      "nombre": "Pasta Dental ORAL-B Complete 4en1 3 Tubo 80g Paquete 3un",
+      "categoria": "Cuidado personal",
+      "precio": "12.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34333004/20126708.jpg?v=639124915414170000",
+      "fuente_url": "https://www.plazavea.com.pe/crema-dental-oralb-complete-4-en-1-tubo-66ml-paquete-3un/p"
+    },
+    {
+      "codigo": "PV-15094",
+      "nombre": "Pasta Dental COLGATE Triple Acción Pack 3x60ml",
+      "categoria": "Cuidado personal",
+      "precio": "13.79",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34332998/20110369.jpg?v=639124915383100000",
+      "fuente_url": "https://www.plazavea.com.pe/crema-dental-colgate-triple-accion-paquete-3un-tubo-60ml/p"
+    },
+    {
+      "codigo": "PV-13540",
+      "nombre": "Jabón Líquido BALLERINA Crema Humectante Doypack 750ml",
+      "categoria": "Cuidado personal",
+      "precio": "10.49",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/2458107/20056315001.jpg?v=637680199005230000",
+      "fuente_url": "https://www.plazavea.com.pe/jabon-liquido-ballerina-crema-humectante-doypack-750ml/p"
+    },
+    {
+      "codigo": "PV-8619",
+      "nombre": "Jabón Antibacterial en Barra PROTEX Avena Protección y Suavidad Pack 3x110g",
+      "categoria": "Cuidado personal",
+      "precio": "10.49",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35462547/20010662004.jpg?v=639207697037000000",
+      "fuente_url": "https://www.plazavea.com.pe/jabon-antibacterial-en-barra-protex-avena-proteccion-y-suavidad-pack-3x110g-20010662004/p"
+    },
+    {
+      "codigo": "PV-102278098",
+      "nombre": "Pack Crema Dental ORAL-B 3D White Brilliant Caja 2un",
+      "categoria": "Cuidado personal",
+      "precio": "16.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36154675/20659543.jpg?v=639250971306400000",
+      "fuente_url": "https://www.plazavea.com.pe/pack-crema-dental-oral-b-3d-white-brilliant-caja-2un-20659543/p"
+    },
+    {
+      "codigo": "PV-102258214",
+      "nombre": "Shampoo SAVITAL Argán Frasco 510ml",
+      "categoria": "Cuidado personal",
+      "precio": "10.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36020074/20642938.jpg?v=639238959809470000",
+      "fuente_url": "https://www.plazavea.com.pe/shampoo-savital-argan-frasco-510ml-20642938/p"
+    },
+    {
+      "codigo": "PV-102119472",
+      "nombre": "Toalla Higiénica KOTEX Comfort y Protección Nocturna Paquete 32un",
+      "categoria": "Cuidado personal",
+      "precio": "13.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36966414/20634067.jpg?v=639313177056970000",
+      "fuente_url": "https://www.plazavea.com.pe/toalla-higienica-kotex-comfort-y-proteccion-nocturna-paquete-32un-20634067/p"
+    },
+    {
+      "codigo": "PV-101998532",
+      "nombre": "Pack PROTEX: Jabón en Barra Limpieza Profunda Pack 3x110g + Jabón en Barra Avena 3x110g",
+      "categoria": "Cuidado personal",
+      "precio": "17.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34308086/K0000015325.jpg?v=639123874295230000",
+      "fuente_url": "https://www.plazavea.com.pe/pack-protex-jabon-en-barra-limpieza-profunda-pack-3x110g-jabon-en-barra-avena-3x110g/p"
+    },
+    {
+      "codigo": "PV-101998520",
+      "nombre": "Pack PALMOLIVE: Jabón en Barra Avena y Azúcar Pack 3x110g + Jabón en Barra Naturals Granada Pack 3x110g",
+      "categoria": "Cuidado personal",
+      "precio": "15.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34307713/K0000015323.jpg?v=639123870451900000",
+      "fuente_url": "https://www.plazavea.com.pe/pack-palmolive-jabon-en-barra-avena-y-azucar-pack-3x110g-jabon-en-barra-naturals-granada-pack-3x110g/p"
+    },
+    {
+      "codigo": "PV-101998517",
+      "nombre": "Pack PALMOLIVE: Jabón en Barra Avena y Azúcar Pack 3x110g + Jabón en Barra Naturals Oliva y Aloe Vera Pack 3x110g",
+      "categoria": "Cuidado personal",
+      "precio": "15.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34307709/K0000015322.jpg?v=639123867127030000",
+      "fuente_url": "https://www.plazavea.com.pe/pack-palmolive-jabon-en-barra-avena-y-azucar-pack-3x110g-jabon-en-barra-naturals-oliva-y-aloe-vera-pack-3x110g/p"
+    },
+    {
+      "codigo": "PV-101784915",
+      "nombre": "Crema Dental COLGATE TOTAL Original Mint Tubo 75ml Paquete 3un",
+      "categoria": "Cuidado personal",
+      "precio": "25.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34468173/20566889.jpg?v=639130805585330000",
+      "fuente_url": "https://www.plazavea.com.pe/crema-dental-colgate-total-original-mint-tubo-75ml-paquete-3un-20566889/p"
+    },
+    {
+      "codigo": "PV-101492949",
+      "nombre": "Jabón de Tocador DOVE Original Barra 90g Paquete 8un",
+      "categoria": "Cuidado personal",
+      "precio": "25.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34221229/20505284.jpg?v=639106667495530000",
+      "fuente_url": "https://www.plazavea.com.pe/jabon-de-tocador-dove-original-barra-90g-paquete-8un/p"
+    },
+    {
+      "codigo": "PV-100810326",
+      "nombre": "Panetón D'ONOFRIO Caja 880g",
+      "categoria": "Panadería",
+      "precio": "24.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34749494/20356038.jpg?v=639154025502630000",
+      "fuente_url": "https://www.plazavea.com.pe/paneton-donofrio-caja-880g/p"
+    },
+    {
+      "codigo": "PV-100632040",
+      "nombre": "Gelatina UNIVERSAL Sabor a Fresa Bolsa 130g",
+      "categoria": "Panadería",
+      "precio": "3.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34361516/20331986.jpg?v=639125054519630000",
+      "fuente_url": "https://www.plazavea.com.pe/gelatina-universal-sabor-a-fresa-bolsa-130g/p"
+    },
+    {
+      "codigo": "PV-100849100",
+      "nombre": "Panetón D'ONOFRIO Caja 880g Paquete 6un",
+      "categoria": "Panadería",
+      "precio": "147.60",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/33209343/20377033.jpg?v=639004895690800000",
+      "fuente_url": "https://www.plazavea.com.pe/paneton-donofrio-caja-880g-paquete-6un/p"
+    },
+    {
+      "codigo": "PV-12674",
+      "nombre": "Panetón BLANCA FLOR Bolsa 900g",
+      "categoria": "Panadería",
+      "precio": "20.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34749440/20085714.jpg?v=639154025167100000",
+      "fuente_url": "https://www.plazavea.com.pe/paneton-clasico-blanca-flor-bolsa-900g/p"
+    },
+    {
+      "codigo": "PV-102343337",
+      "nombre": "Panetón BUON NATALE Bolsa 800g",
+      "categoria": "Panadería",
+      "precio": "18.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36179258/20698983.jpg?v=639253711046670000",
+      "fuente_url": "https://www.plazavea.com.pe/paneton-buon-natale-bolsa-800g-20698983/p"
+    },
+    {
+      "codigo": "PV-101242748",
+      "nombre": "Pan de Molde Blanco XL BIMBO Extra Grande Bolsa 770g",
+      "categoria": "Panadería",
+      "precio": "12.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34831933/20468212.jpg?v=639162180808200000",
+      "fuente_url": "https://www.plazavea.com.pe/pan-de-molde-blanco-xl-bimbo-extra-grande-bolsa-770g/p"
+    },
+    {
+      "codigo": "PV-101163665",
+      "nombre": "Panetón D'ONOFRIO Caja 1.3Kg",
+      "categoria": "Panadería",
+      "precio": "32.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36581461/20464154.jpg?v=639286452113130000",
+      "fuente_url": "https://www.plazavea.com.pe/paneton-donofrio-caja-13kg-20464154/p"
+    },
+    {
+      "codigo": "PV-101154651",
+      "nombre": "Panetoncito D'ONOFRIO Bolsa 80g",
+      "categoria": "Panadería",
+      "precio": "3.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36154700/20464581.jpg?v=639250971411800000",
+      "fuente_url": "https://www.plazavea.com.pe/panetoncito-donofrio-bolsa-80g-20464581/p"
+    },
+    {
+      "codigo": "PV-100849090",
+      "nombre": "Panetón D'ONOFRIO Bolsa 880g Paquete 6un",
+      "categoria": "Panadería",
+      "precio": "133.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/33209342/20377035.jpg?v=639004895677300000",
+      "fuente_url": "https://www.plazavea.com.pe/paneton-donofrio-bolsa-880g-paquete-6un/p"
+    },
+    {
+      "codigo": "PV-100810327",
+      "nombre": "Panetón D'ONOFRIO Bolsa 880g",
+      "categoria": "Panadería",
+      "precio": "22.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34749499/20356036.jpg?v=639154025532270000",
+      "fuente_url": "https://www.plazavea.com.pe/paneton-donofrio-bolsa-880g/p"
+    },
+    {
+      "codigo": "PV-100792753",
+      "nombre": "Chocotoncito D'ONOFRIO Bolsa 80g",
+      "categoria": "Panadería",
+      "precio": "3.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36154694/20357465.jpg?v=639250971387670000",
+      "fuente_url": "https://www.plazavea.com.pe/chocotoncito-donofrio-bolsa-80g-20357465/p"
+    },
+    {
+      "codigo": "PV-100632038",
+      "nombre": "Gelatina UNIVERSAL Sabor a Naranja Bolsa 130g",
+      "categoria": "Panadería",
+      "precio": "3.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34361513/20331988.jpg?v=639125054492600000",
+      "fuente_url": "https://www.plazavea.com.pe/gelatina-universal-sabor-a-naranja-bolsa-130g/p"
+    },
+    {
+      "codigo": "PV-100632035",
+      "nombre": "Gelatina UNIVERSAL Sabor a Piña Bolsa 130g",
+      "categoria": "Panadería",
+      "precio": "3.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34361507/20331985.jpg?v=639125054430330000",
+      "fuente_url": "https://www.plazavea.com.pe/gelatina-universal-sabor-a-pina-bolsa-130g/p"
+    },
+    {
+      "codigo": "PV-100504799",
+      "nombre": "Panetón TODINNO Caja 900g + Panetón TODINNITO Caja 85g",
+      "categoria": "Panadería",
+      "precio": "23.70",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34981916/20289765.jpg?v=639171684667470000",
+      "fuente_url": "https://www.plazavea.com.pe/paneton-todinno-caja-900gpaneton-todinnito-caja-85g/p"
+    },
+    {
+      "codigo": "PV-100495401",
+      "nombre": "Pan Francés x und.",
+      "categoria": "Panadería",
+      "precio": "7.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/18784057/20202029.jpg?v=638001515172200000",
+      "fuente_url": "https://www.plazavea.com.pe/pan-frances-x-un/p"
+    },
+    {
+      "codigo": "PV-100425944",
+      "nombre": "Leche Condensada NESTLÉ Lata 393g",
+      "categoria": "Panadería",
+      "precio": "5.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36810671/20281666.jpg?v=639300187952700000",
+      "fuente_url": "https://www.plazavea.com.pe/leche-condensada-nestle-lata-393g-20281666/p"
+    },
+    {
+      "codigo": "PV-100410914",
+      "nombre": "Mini Panetón GLORIA Bolsa 80g",
+      "categoria": "Panadería",
+      "precio": "3.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36244619/20237632.jpg?v=639258602843500000",
+      "fuente_url": "https://www.plazavea.com.pe/mini-paneton-gloria-bolsa-80g/p"
+    },
+    {
+      "codigo": "PV-11704",
+      "nombre": "Pan Ciabatta x und.",
+      "categoria": "Panadería",
+      "precio": "7.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/31561434/20055417.jpg?v=638866387756900000",
+      "fuente_url": "https://www.plazavea.com.pe/pan-ciabatta/p"
+    },
+    {
+      "codigo": "PV-4811",
+      "nombre": "Tortillas BIMBO Rapiditas Clásicas Bolsa 12un",
+      "categoria": "Panadería",
+      "precio": "7.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34330917/993739.jpg?v=639163103503900000",
+      "fuente_url": "https://www.plazavea.com.pe/tortillas-bimbo-clasicas-bolsa-12un/p"
+    },
+    {
+      "codigo": "PV-4437",
+      "nombre": "Panetón BIMBO Bolsa 900g",
+      "categoria": "Panadería",
+      "precio": "16.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36352034/120822.jpg?v=639269210941970000",
+      "fuente_url": "https://www.plazavea.com.pe/paneton-bimbo-bolsa-900g-120822/p"
+    },
+    {
+      "codigo": "PV-100140036",
+      "nombre": "Avena QUAKER Tradicional Bolsa 900g",
+      "categoria": "Desayunos",
+      "precio": "7.29",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34359769/20251263.jpg?v=639125043115100000",
+      "fuente_url": "https://www.plazavea.com.pe/avena-quaker-tradicional-bolsa-900g/p"
+    },
+    {
+      "codigo": "PV-102119474",
+      "nombre": "Avena Clásica 3 OSITOS Bolsa 100g",
+      "categoria": "Desayunos",
+      "precio": "1.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34986768/20634073.jpg?v=639172423378970000",
+      "fuente_url": "https://www.plazavea.com.pe/avena-clasica-3-ositos-bolsa-100g-20634073/p"
+    },
+    {
+      "codigo": "PV-101032406",
+      "nombre": "Mermelada Fresa GLORIA Pote 310g",
+      "categoria": "Desayunos",
+      "precio": "5.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36012056/20422185.jpg?v=639238142405530000",
+      "fuente_url": "https://www.plazavea.com.pe/mermelada-fresa-gloria-pote-310g-20422185/p"
+    },
+    {
+      "codigo": "PV-100703822",
+      "nombre": "Café Instantáneo ALTOMAYO Gourmet Frasco 170g",
+      "categoria": "Desayunos",
+      "precio": "30.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/28358024/20355666.jpg?v=638363308028570000",
+      "fuente_url": "https://www.plazavea.com.pe/cafe-instantaneo-altomayo-gourmet-frasco-170g/p"
+    },
+    {
+      "codigo": "PV-100383600",
+      "nombre": "Avena Clásica 3 OSITOS Premium Bolsa 900g",
+      "categoria": "Desayunos",
+      "precio": "9.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36615201/20278377.jpg?v=639289766065700000",
+      "fuente_url": "https://www.plazavea.com.pe/avena-clasica-3-ositos-premium-bolsa-900g-20278377/p"
+    },
+    {
+      "codigo": "PV-100009101",
+      "nombre": "Avena QUAKER Tradicional Bolsa 500g",
+      "categoria": "Desayunos",
+      "precio": "6.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34359020/20209713.jpg?v=639125037297000000",
+      "fuente_url": "https://www.plazavea.com.pe/avena-quaker-tradicional-bolsa-500g/p"
+    },
+    {
+      "codigo": "PV-102022789",
+      "nombre": "Café Instantáneo ALTOMAYO Gourmet Doypack 140g",
+      "categoria": "Desayunos",
+      "precio": "25.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34448378/20631235.jpg?v=639141130815070000",
+      "fuente_url": "https://www.plazavea.com.pe/cafe-instantaneo-altomayo-gourmet-doypack-140g-20631235/p"
+    },
+    {
+      "codigo": "PV-101684538",
+      "nombre": "Café Instantáneo NESCAFÉ Kirma Lata 180g",
+      "categoria": "Desayunos",
+      "precio": "19.60",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34370724/20565470.jpg?v=639125110899930000",
+      "fuente_url": "https://www.plazavea.com.pe/cafe-instantaneo-nescafe-kirma-lata-180g/p"
+    },
+    {
+      "codigo": "PV-101548017",
+      "nombre": "Café NESCAFÉ Gold Signature Frasco 190g",
+      "categoria": "Desayunos",
+      "precio": "35.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/31786161/20505936.jpg?v=639077410763330000",
+      "fuente_url": "https://www.plazavea.com.pe/cafe-nescafe-gold-signature-frasco-190g/p"
+    },
+    {
+      "codigo": "PV-101043750",
+      "nombre": "Mermelada GLORIA Fresa Frasco 950g",
+      "categoria": "Desayunos",
+      "precio": "13.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36012055/20422195.jpg?v=639238142399400000",
+      "fuente_url": "https://www.plazavea.com.pe/mermelada-gloria-fresa-frasco-950g-20422195/p"
+    },
+    {
+      "codigo": "PV-101032407",
+      "nombre": "Mermelada Fresa GLORIA Vaso 290g",
+      "categoria": "Desayunos",
+      "precio": "5.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36012057/20422197.jpg?v=639238142411270000",
+      "fuente_url": "https://www.plazavea.com.pe/mermelada-fresa-gloria-vaso-290g-20422197/p"
+    },
+    {
+      "codigo": "PV-100990981",
+      "nombre": "Cereal Bar COSTA Chips Caja 12un",
+      "categoria": "Desayunos",
+      "precio": "3.30",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/28893082/20214623.jpg?v=638482737681700000",
+      "fuente_url": "https://www.plazavea.com.pe/cereal-bar-costa-chips-caja-12un/p"
+    },
+    {
+      "codigo": "PV-100703820",
+      "nombre": "Café Instantáneo ALTOMAYO Gourmet Frasco 45g",
+      "categoria": "Desayunos",
+      "precio": "12.29",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/28358022/20355665.jpg?v=638363301204930000",
+      "fuente_url": "https://www.plazavea.com.pe/cafe-instantaneo-altomayo-gourmet-frasco-45g/p"
+    },
+    {
+      "codigo": "PV-100676581",
+      "nombre": "Mermelada de Fresa FANNY Vaso 290g",
+      "categoria": "Desayunos",
+      "precio": "6.30",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34361585/20352692.jpg?v=639125054977830000",
+      "fuente_url": "https://www.plazavea.com.pe/mermelada-de-fresa-fanny-vaso-290g/p"
+    },
+    {
+      "codigo": "PV-100425928",
+      "nombre": "Café Instantáneo NESCAFÉ Tradición Frasco 170g",
+      "categoria": "Desayunos",
+      "precio": "22.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/31481005/20281505.jpg?v=638853121107500000",
+      "fuente_url": "https://www.plazavea.com.pe/cafe-instantaneo-nescafe-tradicion-frasco-170g/p"
+    },
+    {
+      "codigo": "PV-100383633",
+      "nombre": "Avena Integral GRANO DE ORO Bolsa 500g",
+      "categoria": "Desayunos",
+      "precio": "2.79",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/16382327/20278482.jpg?v=637970171193070000",
+      "fuente_url": "https://www.plazavea.com.pe/avena-integral-grano-de-oro-bolsa-500g/p"
+    },
+    {
+      "codigo": "PV-13720",
+      "nombre": "Chocolate para Taza SOL DEL CUSCO Canela y Clavo Tableta 90g",
+      "categoria": "Desayunos",
+      "precio": "2.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34596700/20100882.jpg?v=639136134628570000",
+      "fuente_url": "https://www.plazavea.com.pe/chocolate-para-taza-sol-del-cusco-con-canela-y-clavo-barra-90gr/p"
+    },
+    {
+      "codigo": "PV-3500",
+      "nombre": "Chocolate para Taza WINTER'S Canela y Clavo Tableta 80g",
+      "categoria": "Desayunos",
+      "precio": "1.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36876041/20066474.jpg?v=639307210581470000",
+      "fuente_url": "https://www.plazavea.com.pe/chocolate-para-taza-winters-canela-y-clavo-tableta-80g-20066474/p"
+    },
+    {
+      "codigo": "PV-2831",
+      "nombre": "Manzanilla MC COLIN'S Caja 100un",
+      "categoria": "Desayunos",
+      "precio": "12.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/29808678/151382.jpg?v=638654704213100000",
+      "fuente_url": "https://www.plazavea.com.pe/manzanilla-mc-colins-caja-100un/p"
+    },
+    {
+      "codigo": "PV-315",
+      "nombre": "Té Canela y Clavo MC COLIN'S Caja 100un",
+      "categoria": "Desayunos",
+      "precio": "12.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/24092109/1019834002.jpg?v=638077250760830000",
+      "fuente_url": "https://www.plazavea.com.pe/te-canela-y-clavo-mc-colins-caja-100un/p"
+    },
+    {
+      "codigo": "PV-102090723",
+      "nombre": "Chocolate para Taza SAYON Tableta 85g",
+      "categoria": "Desayunos",
+      "precio": "2.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34826848/20633644.jpg?v=639161894879230000",
+      "fuente_url": "https://www.plazavea.com.pe/chocolate-para-taza-sayon-tableta-85g-20633644/p"
+    },
+    {
+      "codigo": "PV-101582351",
+      "nombre": "Café Instantáneo NESCAFÉ Kirma Doypack 230g",
+      "categoria": "Desayunos",
+      "precio": "22.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/31949742/20506836.jpg?v=638917699853230000",
+      "fuente_url": "https://www.plazavea.com.pe/cafe-instantaneo-nescafe-kirma-doypack-230g/p"
+    },
+    {
+      "codigo": "PV-101560177",
+      "nombre": "Café Liofilizado Clásico JUAN VALDÉZ Frasco 150g",
+      "categoria": "Desayunos",
+      "precio": "60.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34369072/20506105.jpg?v=639125099905770000",
+      "fuente_url": "https://www.plazavea.com.pe/cafe-liofilizado-clasico-juan-valdez-frasco-150g/p"
+    },
+    {
+      "codigo": "PV-101358712",
+      "nombre": "Cebada ECCO Doypack 170g",
+      "categoria": "Desayunos",
+      "precio": "9.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36807473/20469169.jpg?v=639300131960630000",
+      "fuente_url": "https://www.plazavea.com.pe/cebada-ecco-doypack-170g-20469169/p"
+    },
+    {
+      "codigo": "PV-101125543",
+      "nombre": "Chocolate para Taza SOL DE CUSCO Pasta Pura Tableta 80g",
+      "categoria": "Desayunos",
+      "precio": "13.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/29561379/20463146.jpg?v=638629130259130000",
+      "fuente_url": "https://www.plazavea.com.pe/chocolate-para-taza-sol-de-cusco-pasta-pura-tableta-80g/p"
+    },
+    {
+      "codigo": "PV-101089349",
+      "nombre": "Pack Hot Dog Ahumado SALCHICHERÍA SUIZA Paquete 600g",
+      "categoria": "Quesos y fiambres",
+      "precio": "11.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34364412/20426552.jpg?v=639125073751500000",
+      "fuente_url": "https://www.plazavea.com.pe/pack-hot-dog-s--suiza-paquete-600g/p"
+    },
+    {
+      "codigo": "PV-101062100",
+      "nombre": "Queso Fresco BELL'S Paquete 300g",
+      "categoria": "Quesos y fiambres",
+      "precio": "8.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/29179971/20424275.jpg?v=638549697643700000",
+      "fuente_url": "https://www.plazavea.com.pe/queso-fresco-bells-paquete-300g/p"
+    },
+    {
+      "codigo": "PV-100552577",
+      "nombre": "Jamón Pizzero BRAEDT Paquete 480g",
+      "categoria": "Quesos y fiambres",
+      "precio": "9.60",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/25708364/20328405.jpg?v=638121971900030000",
+      "fuente_url": "https://www.plazavea.com.pe/jamon-pizzero-braedt-tamano-familiar-empaque-480g/p"
+    },
+    {
+      "codigo": "PV-100542296",
+      "nombre": "Queso Edam LAIVE Paquete 440g",
+      "categoria": "Quesos y fiambres",
+      "precio": "20.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/28992565/20235733.jpg?v=638489378665770000",
+      "fuente_url": "https://www.plazavea.com.pe/queso-edam-laive-paquete-440g/p"
+    },
+    {
+      "codigo": "PV-100371215",
+      "nombre": "Queso Edam BRAEDT Paquete 440g",
+      "categoria": "Quesos y fiambres",
+      "precio": "19.60",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/18979374/20265110.jpg?v=638004155453700000",
+      "fuente_url": "https://www.plazavea.com.pe/queso-edam-braedt-paquete-440g/p"
+    },
+    {
+      "codigo": "PV-100117714",
+      "nombre": "Queso Crema PHILADELPHIA Brick Original Paquete 180g",
+      "categoria": "Quesos y fiambres",
+      "precio": "10.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34196399/20236774.jpg?v=639102201981370000",
+      "fuente_url": "https://www.plazavea.com.pe/queso-crema-philadelphia-brick-original-caja-180g/p"
+    },
+    {
+      "codigo": "PV-23673",
+      "nombre": "Salchicha de Huacho CASA EUROPA Paquete 150g",
+      "categoria": "Quesos y fiambres",
+      "precio": "4.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/222966/20128287.jpg?v=636972466948530000",
+      "fuente_url": "https://www.plazavea.com.pe/salchicha-de-huacho-casa-europa-paquete-150g/p"
+    },
+    {
+      "codigo": "PV-23617",
+      "nombre": "Jamón Inglés CASA EUROPA Paquete 200g",
+      "categoria": "Quesos y fiambres",
+      "precio": "10.10",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/27474871/20111040.jpg?v=638296704292800000",
+      "fuente_url": "https://www.plazavea.com.pe/jamon-ingles-casa-europa-paquete-200g/p"
+    },
+    {
+      "codigo": "PV-22543",
+      "nombre": "Pack Jamón Pizza BRAEDT Queso Edam 370g",
+      "categoria": "Quesos y fiambres",
+      "precio": "10.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/18979292/20125025.jpg?v=638004152225600000",
+      "fuente_url": "https://www.plazavea.com.pe/pack-braedt-jamon-pizza-paquete-200g-queso-edam-paquete-200g-paquete-2un/p"
+    },
+    {
+      "codigo": "PV-18598",
+      "nombre": "Chorizo Parrillero Precocido BRAEDT Paquete 500g",
+      "categoria": "Quesos y fiambres",
+      "precio": "12.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/2446126/20041551.jpg?v=637677549876400000",
+      "fuente_url": "https://www.plazavea.com.pe/chorizo-parrillero-precocido-braedt-paquete-500g/p"
+    },
+    {
+      "codigo": "PV-9036",
+      "nombre": "Queso Cremoso Rectangular LAIVE Paquete 227g",
+      "categoria": "Quesos y fiambres",
+      "precio": "9.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34868309/721714.jpg?v=639165348524870000",
+      "fuente_url": "https://www.plazavea.com.pe/queso-cremoso-rectangular-laive-sachet-227g/p"
+    },
+    {
+      "codigo": "PV-8930",
+      "nombre": "Queso Parmesano Rallado LAIVE Paquete 35g",
+      "categoria": "Quesos y fiambres",
+      "precio": "4.60",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/28992412/27649.jpg?v=638489376318900000",
+      "fuente_url": "https://www.plazavea.com.pe/queso-parmesano-rallado-laive-paquete-35g/p"
+    },
+    {
+      "codigo": "PV-8564",
+      "nombre": "Queso Cottage PLUSA Paquete 225g",
+      "categoria": "Quesos y fiambres",
+      "precio": "11.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/180113/957134.jpg?v=635939186159030000",
+      "fuente_url": "https://www.plazavea.com.pe/queso-cottage-plusa-paquete-225g/p"
+    },
+    {
+      "codigo": "PV-101682767",
+      "nombre": "Queso Fundido Cheddar GLORIA Paquete 136g",
+      "categoria": "Quesos y fiambres",
+      "precio": "5.80",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36336943/20565198.jpg?v=639268160192700000",
+      "fuente_url": "https://www.plazavea.com.pe/queso-fundido-cheddar-gloria-paquete-136g-20565198/p"
+    },
+    {
+      "codigo": "PV-101682766",
+      "nombre": "Queso Mozzarella en Bola GLORIA Paquete 250g",
+      "categoria": "Quesos y fiambres",
+      "precio": "10.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34370630/20565207.jpg?v=639125110298130000",
+      "fuente_url": "https://www.plazavea.com.pe/queso-mozzarella-en-bola-gloria-paquete-250g/p"
+    },
+    {
+      "codigo": "PV-14742",
+      "nombre": "Toallitas Húmedas para Bebé BABYSEC Ultra con Aloe Vera Paquete 50un Pack 3un",
+      "categoria": "Bebé",
+      "precio": "7.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30424254/20108190.jpg?v=638730706166300000",
+      "fuente_url": "https://www.plazavea.com.pe/toallitas-humedas-para-bebe-babysec-ultra-con-aloe-vera-paquete-50un-pack-3un/p"
+    },
+    {
+      "codigo": "PV-101089397",
+      "nombre": "Toallitas Húmedas BABYSEC Super Premium Paquete 240un",
+      "categoria": "Bebé",
+      "precio": "25.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/30626718/20426666.jpg?v=638757216475430000",
+      "fuente_url": "https://www.plazavea.com.pe/toallitas-humedas-babysec-super-premium-paquete-240un/p"
+    },
+    {
+      "codigo": "PV-101924915",
+      "nombre": "Pañales para Bebé BABYSEC Super Premium XXXG Paquete 54un",
+      "categoria": "Bebé",
+      "precio": "41.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34475585/20570364.jpg?v=639130834594300000",
+      "fuente_url": "https://www.plazavea.com.pe/panales-para-bebe-babysec-super-premium-xxxg-paquete-54un-20570364/p"
+    },
+    {
+      "codigo": "PV-101400072",
+      "nombre": "Toallitas Húmedas HUGGIES Limpieza Efectiva Desechables Paquete 288un",
+      "categoria": "Bebé",
+      "precio": "29.30",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34366159/20497896.jpg?v=639125084491870000",
+      "fuente_url": "https://www.plazavea.com.pe/toallitas-humedas-huggies-limpieza-efectiva-desechables-paquete-288un/p"
+    },
+    {
+      "codigo": "PV-101143976",
+      "nombre": "Toallitas Húmedas HUGGIES Puro y Natural Desechables Paquete 240un",
+      "categoria": "Bebé",
+      "precio": "31.20",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34364935/20464159.jpg?v=639125076862700000",
+      "fuente_url": "https://www.plazavea.com.pe/toallitas-humedas-huggies-puro-y-natural-desechables-paquete-240un/p"
+    },
+    {
+      "codigo": "PV-100838954",
+      "nombre": "Toallitas Húmedas BABYSEC Paquete 135un",
+      "categoria": "Bebé",
+      "precio": "12.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36726947/20386040.jpg?v=639293246266070000",
+      "fuente_url": "https://www.plazavea.com.pe/toallitas-humedas-babysec-paquete-135un-20386040/p"
+    },
+    {
+      "codigo": "PV-100382078",
+      "nombre": "Toallitas Húmedas HUGGIES Cuidado 4 en 1 Desechables Paquete 240un",
+      "categoria": "Bebé",
+      "precio": "28.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34358713/20201640.jpg?v=639125034450800000",
+      "fuente_url": "https://www.plazavea.com.pe/toallitas-humedas-huggies-cuidado-4-en-1-desechables-paquete-240un/p"
+    },
+    {
+      "codigo": "PV-57976",
+      "nombre": "Toallitas Húmedas HUGGIES Limpieza Efectiva Desechables Paquete 192un",
+      "categoria": "Bebé",
+      "precio": "21.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/34358040/20184272.jpg?v=639125030032900000",
+      "fuente_url": "https://www.plazavea.com.pe/toallitas-humedas-huggies-limpieza-efectiva-desechables-paquete-192un/p"
+    },
+    {
+      "codigo": "PV-102306911",
+      "nombre": "Pañales para Bebé HUGGIES Natural Care Etapa 7/XXXXG Paquete 80un",
+      "categoria": "Bebé",
+      "precio": "98.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36523536/20676572.jpg?v=639282118608970000",
+      "fuente_url": "https://www.plazavea.com.pe/panales-para-bebe-huggies-natural-care-etapa-7xxxxg-paquete-80un-20676572/p"
+    },
+    {
+      "codigo": "PV-102278099",
+      "nombre": "Toallitas Húmedas TUINIES Avengers Paquete 100un",
+      "categoria": "Bebé",
+      "precio": "7.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36043812/20659546.jpg?v=639240619821230000",
+      "fuente_url": "https://www.plazavea.com.pe/toallitas-humedas-tuinies-avengers-paquete-100un-20659546/p"
+    },
+    {
+      "codigo": "PV-102239789",
+      "nombre": "Arena para Gato DE PATAS Bolsa 20Kg",
+      "categoria": "Mascotas",
+      "precio": "33.40",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35693925/20633432.jpg?v=639241514766570000",
+      "fuente_url": "https://www.plazavea.com.pe/arena-para-gato-de-patas-bolsa-20kg-20633432/p"
+    },
+    {
+      "codigo": "PV-100103094",
+      "nombre": "Alimento para Gato CAT CHOW Esterilizado Adulto Sabor Pescado Bolsa 8Kg",
+      "categoria": "Mascotas",
+      "precio": "85.00",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36858718/20236382.jpg?v=639304383602370000",
+      "fuente_url": "https://www.plazavea.com.pe/alimento-para-gato-cat-chow-esterilizado-adulto-sabor-pescado-bolsa-8kg-20236382/p"
+    },
+    {
+      "codigo": "PV-47336",
+      "nombre": "Alimento para Perro RICOCAN Adultos Medianos y Grandes Sabor Cordero y Cereales Bolsa 15Kg",
+      "categoria": "Mascotas",
+      "precio": "98.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36859611/20171975.jpg?v=639304386095300000",
+      "fuente_url": "https://www.plazavea.com.pe/alimento-para-perro-ricocan-adultos-medianos-y-grandes-sabor-cordero-y-cereales-bolsa-15kg-20171975/p"
+    },
+    {
+      "codigo": "PV-23350",
+      "nombre": "Arena para Gato KLINKAT Bolsa 20Kg",
+      "categoria": "Mascotas",
+      "precio": "59.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/530239/20126641.jpg?v=637419678440700000",
+      "fuente_url": "https://www.plazavea.com.pe/arena-para-gatos-klinkat-100-natural-bolsa-20kg/p"
+    },
+    {
+      "codigo": "PV-12184",
+      "nombre": "Arena para Gato KLINKAT Bolsa 10Kg",
+      "categoria": "Mascotas",
+      "precio": "31.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/529477/995587.jpg?v=637419653426430000",
+      "fuente_url": "https://www.plazavea.com.pe/arena-para-gatos-klinkat-100-natural-bolsa-10kg/p"
+    },
+    {
+      "codigo": "PV-102239786",
+      "nombre": "Arena para Gato DE PATAS Bolsa 10Kg",
+      "categoria": "Mascotas",
+      "precio": "19.60",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/35693924/20633435.jpg?v=639241513014830000",
+      "fuente_url": "https://www.plazavea.com.pe/arena-para-gato-de-patas-bolsa-10kg-20633435/p"
+    },
+    {
+      "codigo": "PV-101583210",
+      "nombre": "Alimento para Perro DE PATAS Adulto Perros Medianos y Grandes Bolsa 25Kg",
+      "categoria": "Mascotas",
+      "precio": "102.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36859182/20506394.jpg?v=639304384795800000",
+      "fuente_url": "https://www.plazavea.com.pe/alimento-para-perro-de-patas-adulto-perros-medianos-y-grandes-bolsa-25kg-20506394/p"
+    },
+    {
+      "codigo": "PV-100887242",
+      "nombre": "Alimento para Gato FRISKIES Adulto Selección Especial Bolsa 7.5Kg",
+      "categoria": "Mascotas",
+      "precio": "79.90",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36859111/20391164.jpg?v=639304384592100000",
+      "fuente_url": "https://www.plazavea.com.pe/alimento-para-gato-friskies-adulto-seleccion-especial-bolsa-75kg-20391164/p"
+    },
+    {
+      "codigo": "PV-99927117",
+      "nombre": "Alimento Húmedo para Gato WHISKAS Adulto Sabor Carne Pouch 85g",
+      "categoria": "Mascotas",
+      "precio": "3.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36858463/20198666.jpg?v=639304382957500000",
+      "fuente_url": "https://www.plazavea.com.pe/alimento-humedo-para-gato-whiskas-adulto-sabor-carne-pouch-85g-20198666/p"
+    },
+    {
+      "codigo": "PV-69612",
+      "nombre": "Alimento Húmedo para Gato RICOCAT Adulto Sabor Hígado y Pollo Lata 330g",
+      "categoria": "Mascotas",
+      "precio": "6.50",
+      "stock_actual": 25,
+      "imagen_url": "https://plazavea.vteximg.com.br/arquivos/ids/36858597/20189032.jpg?v=639304383259530000",
+      "fuente_url": "https://www.plazavea.com.pe/alimento-humedo-para-gato-ricocat-adulto-sabor-higado-y-pollo-lata-330g-20189032/p"
+    }
+  ]
+}

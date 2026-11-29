@@ -48,14 +48,6 @@
     <circle cx="0" cy="0" r="18" fill="#FF9245" />
   </g>
 
-  <!-- Letrero superior decorativo -->
-  <g transform="translate(800 105)" text-anchor="middle">
-    <rect x="-255" y="-44" width="510" height="72" rx="36" fill="#FFFFFF" fill-opacity="0.08" stroke="#92D5A8" stroke-opacity="0.35" stroke-width="1.5" />
-    <text x="0" y="3" fill="#F8FAF4" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="1.5">
-      Minimarket Primavera
-    </text>
-  </g>
-
   <!-- Marca de agua sutil inferior -->
   <text x="800" y="845" text-anchor="middle" fill="#C1FFD3" fill-opacity="0.45" font-family="sans-serif" font-size="14" letter-spacing="4">
     FRESCURA Y CALIDAD TODOS LOS DÍAS · PERÚ
